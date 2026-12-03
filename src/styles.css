@@ -1,0 +1,27 @@
+@import "tailwindcss";
+
+@theme {
+  --font-overpass: "Overpass Mono", monospace;
+  --font-bartle: "BBH Bartle", sans-serif;
+}
+
+body {
+  background: #f8f9fc;
+  color: #161616;
+}
+
+#app {
+  max-width: 1440px;
+  margin: 0 auto;
+  container-type: inline-size;
+}
+
+.portfolio-page {
+  width: 1440px;
+  zoom: min(1, tan(atan2(100cqw, 1440px)));
+}
+
+a:focus-visible {
+  outline: 2px solid #196ec7;
+  outline-offset: 4px;
+}
