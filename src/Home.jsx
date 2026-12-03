@@ -1,7 +1,7 @@
 import React from 'react';
 import { SiteHeader, SiteFooter } from './SiteChrome';
 
-const portrait = `${import.meta.env.BASE_URL}assets/nicholas-portrait.png`;
+const portrait = `${import.meta.env.BASE_URL}assets/nicholas-full-body.png`;
 const arrow = `${import.meta.env.BASE_URL}assets/home-lucide-arrow-down-right4.svg`;
 
 const caseStudies = [
@@ -83,15 +83,17 @@ export default function Home() {
           <div className="site-shell intro-layout">
             <div className="intro-showcase">
               <div className="intro-copy">
-                <h1 id="intro-title">Nicholas Vittitow</h1>
                 <p className="intro-summary">
                   I enjoy bridging the gap between human needs and business objectives through purposeful design.
                 </p>
               </div>
               <div className="intro-art">
-                <span className="intro-masthead" aria-hidden="true">Portfolio</span>
-                <img className="intro-portrait" src={portrait} alt="Nicholas Vittitow" fetchPriority="high" />
-                <div className="intro-trace" aria-hidden="true"><span /></div>
+                <h1 id="intro-title" className="intro-masthead">
+                  <span>Nicholas</span>{' '}<span>Vittitow</span>
+                </h1>
+                <div className="intro-portrait-frame">
+                  <img className="intro-portrait" src={portrait} alt="Nicholas Vittitow" width="1024" height="1536" fetchPriority="high" />
+                </div>
                 <p className="intro-role">UI / UX Designer &amp; Marketing Designer</p>
               </div>
               <div className="intro-actions">
