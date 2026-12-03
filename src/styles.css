@@ -25,3 +25,14 @@ a:focus-visible {
   outline: 2px solid #196ec7;
   outline-offset: 4px;
 }
+
+/* The exported Figma layers already include their drop shadows. */
+.figma-layer-with-shadow {
+  position: absolute;
+  top: -8px;
+  left: -12px;
+  width: calc(100% + 24px);
+  height: calc(100% + 24px);
+  max-width: none;
+  pointer-events: none;
+}

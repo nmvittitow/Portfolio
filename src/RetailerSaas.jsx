@@ -287,10 +287,8 @@ export default function RetailerSaas() {
           </div>
         </div>
         <div className="content-stretch flex gap-[32px] items-center justify-center relative shrink-0 w-full" data-node-id="1:629">
-          <div className="h-[340.298px] relative rounded-[16px] shadow-[0px_4px_12px_0px_rgba(0,0,0,0.25)] shrink-0 w-[685.695px]" data-node-id="1:630" data-name="image 380">
-            <div className="absolute inset-0 overflow-hidden pointer-events-none rounded-[16px]">
-              <img alt="" className="absolute h-[100.16%] left-0 max-w-none top-0 w-full" src={imgImage380} />
-            </div>
+          <div className="h-[340.298px] relative rounded-[16px] shrink-0 w-[685.695px]" data-node-id="1:630" data-name="image 380">
+            <img alt="" className="figma-layer-with-shadow" src={imgImage380} />
           </div>
           <div className="content-stretch flex flex-[1_0_0] flex-col gap-[32px] items-start min-w-px relative" data-node-id="1:631">
             <p className="[word-break:break-word] font-overpass font-normal leading-[normal] relative shrink-0 text-[#161616] text-[36px] w-full" data-node-id="1:632">

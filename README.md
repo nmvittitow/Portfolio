@@ -29,7 +29,7 @@ Open the repository on GitHub and choose **Compare & pull request**. Use `main` 
 
 ## Design assets
 
-The first implementation is pending the original Figma images and vectors. They belong in `public/assets/`. Run `node scripts/check-assets.mjs` to list missing files. The Pages deployment checks these assets before publishing. The Figma file contains no separate resume frame.
+The Figma image and vector exports live in `public/assets/`. Run `node scripts/check-assets.mjs` to list the files still pending. The Pages workflow checks for the complete asset set before publishing. The Figma file contains no separate resume frame.
 
 ## GitHub Pages
 

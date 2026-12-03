@@ -72,12 +72,7 @@ export default function Home() {
         </div>
         <div className="relative shrink-0 size-[569.951px]" data-node-id="1:38">
           <div className="absolute left-0 rounded-[5079.27px] size-[569.951px] top-0" data-node-id="1:39" data-name="image 407">
-            <div aria-hidden className="absolute inset-0 pointer-events-none rounded-[5079.27px]">
-              <div className="absolute bg-[#1d72cb] inset-0 rounded-[5079.27px]" />
-              <div className="absolute inset-0 overflow-hidden rounded-[5079.27px]">
-                <img alt="" className="absolute h-[124.73%] left-0 max-w-none top-0 w-full" src={imgImage407} />
-              </div>
-            </div>
+            <img alt="Nicholas Vittitow" className="absolute inset-0 size-full" src={imgImage407} />
           </div>
         </div>
       </main>
@@ -251,7 +246,7 @@ export default function Home() {
           <div className="content-stretch flex flex-[1_0_0] h-full items-center justify-center min-w-px relative" data-node-id="1:110" data-name="Image div">
             <div className="h-[382.592px] relative shrink-0 w-[575.275px]" data-node-id="1:111" data-name="f129672b-da6e-4025-9022-3064a850764d 4">
               <div className="absolute inset-0 overflow-hidden pointer-events-none">
-                <img alt="" className="absolute h-[100.22%] left-0 max-w-none top-[-0.18%] w-[99.98%]" src={imgF129672BDa6E402590223064A850764D4} />
+                <img alt="" className="absolute inset-0 size-full" src={imgF129672BDa6E402590223064A850764D4} />
               </div>
             </div>
           </div>

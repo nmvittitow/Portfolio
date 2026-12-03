@@ -64,7 +64,7 @@ export default function EmployeeTablet() {
         </div>
         <div className="h-[490.991px] relative shrink-0 w-[738.266px]" data-node-id="1:393" data-name="f129672b-da6e-4025-9022-3064a850764d 4">
           <div className="absolute inset-0 overflow-hidden pointer-events-none">
-            <img alt="" className="absolute h-[100.22%] left-0 max-w-none top-[-0.18%] w-[99.98%]" src={imgF129672BDa6E402590223064A850764D4} />
+            <img alt="" className="absolute inset-0 size-full" src={imgF129672BDa6E402590223064A850764D4} />
           </div>
         </div>
       </div>
@@ -249,8 +249,8 @@ export default function EmployeeTablet() {
                 </div>
               </div>
               <div className="content-stretch flex h-[552px] items-center justify-center overflow-clip px-[64px] py-[36px] relative rounded-[14.858px] shrink-0 w-[595px]" data-node-id="1:446">
-                <div className="h-[505.645px] relative rounded-[16px] shadow-[0px_4px_12px_0px_rgba(0,0,0,0.25)] shrink-0 w-[542.164px]" data-node-id="1:447" data-name="image 382">
-                  <img alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none rounded-[16px] size-full" src={imgImage382} />
+                <div className="h-[505.645px] relative rounded-[16px] shrink-0 w-[542.164px]" data-node-id="1:447" data-name="image 382">
+                  <img alt="" className="figma-layer-with-shadow" src={imgImage382} />
                 </div>
               </div>
             </div>
@@ -274,7 +274,7 @@ export default function EmployeeTablet() {
                     <div className="absolute inset-[-30.24%_3.16%_43.49%_5.7%] mask-alpha mask-intersect mask-no-clip mask-no-repeat mask-position-[-5.203px_99.059px] mask-size-[372.868px_233.126px]" data-node-id="1:458" style={{ maskImage: `url("${imgScreen}")` }} data-name="Screen">
                       <div aria-hidden className="absolute inset-0 pointer-events-none">
                         <div className="absolute bg-[var(--color-2,black)] inset-0" />
-                        <img alt="" className="absolute max-w-none object-cover size-full" src={imgScreen1} />
+                        <img alt="" className="absolute left-0 top-[99.059px] h-[152px] w-full max-w-none" src={imgScreen1} />
                       </div>
                       <div className="absolute h-[231.097px] left-[-0.3px] top-[99.86px] w-[369.755px]" data-node-id="1:460" data-name="Checkout resolve alert 1">
                         <img alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgCheckoutResolveAlert1} />
@@ -286,7 +286,7 @@ export default function EmployeeTablet() {
                       <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgRectangle475} />
                     </div>
                     <div className="absolute h-[537.066px] left-[-169px] top-[25.96px] w-[621.272px]" data-node-id="1:463" data-name="Subtract">
-                      <img alt="" className="absolute block inset-0 max-w-none size-full" height="537.066" src={imgSubtract} width="621.272" />
+                      <img alt="" className="absolute left-[169px] top-0 h-[451.037px] w-[452.273px] max-w-none" src={imgSubtract} />
                     </div>
                   </div>
                 </div>
@@ -321,10 +321,8 @@ export default function EmployeeTablet() {
           </div>
         </div>
         <div className="content-stretch flex gap-[32px] items-center justify-center relative shrink-0 w-full" data-node-id="1:469">
-          <div className="h-[340.298px] relative rounded-[16px] shadow-[0px_4px_12px_0px_rgba(0,0,0,0.25)] shrink-0 w-[685.695px]" data-node-id="1:470" data-name="image 380">
-            <div className="absolute inset-0 overflow-hidden pointer-events-none rounded-[16px]">
-              <img alt="" className="absolute h-[100.16%] left-0 max-w-none top-0 w-full" src={imgImage380} />
-            </div>
+          <div className="h-[340.298px] relative rounded-[16px] shrink-0 w-[685.695px]" data-node-id="1:470" data-name="image 380">
+            <img alt="" className="figma-layer-with-shadow" src={imgImage380} />
           </div>
           <div className="content-stretch flex flex-[1_0_0] flex-col gap-[32px] items-start min-w-px relative" data-node-id="1:471">
             <p className="[word-break:break-word] font-overpass font-normal leading-[normal] relative shrink-0 text-[#161616] text-[36px] w-full" data-node-id="1:472">
@@ -354,10 +352,8 @@ export default function EmployeeTablet() {
             </div>
           </div>
           <div className="content-stretch flex flex-col gap-[8px] items-center relative shrink-0 w-[511px]" data-node-id="1:480">
-            <div className="aspect-[733.3994140625/534.23828125] relative rounded-[16px] shadow-[0px_4px_12px_0px_rgba(0,0,0,0.25)] shrink-0 w-full" data-node-id="1:481" data-name="image 385">
-              <div className="absolute inset-0 overflow-hidden pointer-events-none rounded-[16px]">
-                <img alt="" className="absolute h-full left-[-58.26%] max-w-none top-0 w-[158.26%]" src={imgImage385} />
-              </div>
+            <div className="aspect-[733.3994140625/534.23828125] relative rounded-[16px] shrink-0 w-full" data-node-id="1:481" data-name="image 385">
+              <img alt="" className="figma-layer-with-shadow" src={imgImage385} />
             </div>
             <p className="[word-break:break-word] font-overpass font-bold leading-[normal] relative shrink-0 text-[#161616] text-[12px] text-center w-full" data-node-id="1:482">
               *Resolve Event Example*
@@ -366,8 +362,8 @@ export default function EmployeeTablet() {
         </div>
         <div className="bg-white content-stretch flex gap-[32px] h-[729px] items-center p-[24px] relative rounded-[16px] shrink-0 w-full" data-node-id="1:483">
           <div className="content-stretch flex flex-col gap-[8px] items-center relative shrink-0 w-[511px]" data-node-id="1:484">
-            <div className="relative rounded-[16px] shadow-[0px_4px_12px_0px_rgba(0,0,0,0.25)] shrink-0 size-[507.117px]" data-node-id="1:485" data-name="image 383">
-              <img alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none rounded-[16px] size-full" src={imgImage383} />
+            <div className="relative rounded-[16px] shrink-0 size-[507.117px]" data-node-id="1:485" data-name="image 383">
+              <img alt="" className="figma-layer-with-shadow" src={imgImage383} />
             </div>
             <p className="[word-break:break-word] font-overpass font-bold leading-[normal] min-w-full relative shrink-0 text-[#161616] text-[12px] text-center w-[min-content]" data-node-id="1:486">
               *Resolve Event Example*
@@ -410,8 +406,8 @@ export default function EmployeeTablet() {
             </div>
           </div>
           <div className="content-stretch flex flex-col gap-[8px] items-center relative shrink-0 w-[511px]" data-node-id="1:498">
-            <div className="h-[298.622px] relative rounded-[16px] shadow-[0px_4px_12px_0px_rgba(0,0,0,0.25)] shrink-0 w-[487px]" data-node-id="1:499" data-name="image 384">
-              <img alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none rounded-[16px] size-full" src={imgImage384} />
+            <div className="h-[298.622px] relative rounded-[16px] shrink-0 w-[487px]" data-node-id="1:499" data-name="image 384">
+              <img alt="" className="figma-layer-with-shadow" src={imgImage384} />
             </div>
             <p className="[word-break:break-word] font-overpass font-bold leading-[normal] min-w-full relative shrink-0 text-[#161616] text-[12px] text-center w-[min-content]" data-node-id="1:500">
               *Resolve Event Example*
