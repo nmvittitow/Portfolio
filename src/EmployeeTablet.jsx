@@ -422,10 +422,8 @@ export default function EmployeeTablet() {
           </div>
           <div className="aspect-[1152/739] content-stretch flex flex-col items-center relative shrink-0 w-full" data-node-id="1:504">
             <div className="content-stretch flex flex-[1_0_0] flex-col items-center min-h-px overflow-clip relative rounded-[64.416px] w-[1139px]" data-node-id="1:505">
-              <div className="h-[748.04px] relative rounded-[23.969px] shadow-[0px_5.992px_17.977px_0px_rgba(0,0,0,0.25)] shrink-0 w-[1130.078px]" data-node-id="1:506" data-name="website-optimized-02 1">
-                <div className="absolute inset-0 overflow-hidden pointer-events-none rounded-[23.969px]">
-                  <img alt="" className="absolute h-[126.03%] left-[-23.26%] max-w-none top-[-11.15%] w-[148.31%]" src={imgWebsiteOptimized021} />
-                </div>
+              <div className="h-[748.04px] relative rounded-[23.969px] shrink-0 w-[1130.078px]" data-node-id="1:506" data-name="website-optimized-02 1">
+                <img alt="" className="absolute left-[-4.461px] top-0 h-[739px] w-[1139px] max-w-none pointer-events-none" src={imgWebsiteOptimized021} />
               </div>
             </div>
           </div>

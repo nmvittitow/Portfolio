@@ -4,6 +4,7 @@ const imgImage386 = `${import.meta.env.BASE_URL}assets/retailer-saas-image386.pn
 const imgImage401 = `${import.meta.env.BASE_URL}assets/retailer-saas-image401.png`;
 const imgImage389 = `${import.meta.env.BASE_URL}assets/retailer-saas-image389.png`;
 const imgCampaignManagementImg1 = `${import.meta.env.BASE_URL}assets/retailer-saas-campaign-management-img1.png`;
+const imgImage390 = `${import.meta.env.BASE_URL}assets/retailer-saas-image390.png`;
 const imgImage391 = `${import.meta.env.BASE_URL}assets/retailer-saas-image391.png`;
 const imgImage380 = `${import.meta.env.BASE_URL}assets/retailer-saas-image380.png`;
 const imgImage402 = `${import.meta.env.BASE_URL}assets/retailer-saas-image402.png`;
@@ -166,8 +167,8 @@ export default function RetailerSaas() {
           </div>
         </div>
         <div className="content-stretch flex gap-[32px] items-center relative shrink-0 w-full" data-node-id="1:602">
-          <div className="h-[582.498px] relative rounded-[16px] shadow-[0px_4px_12px_0px_rgba(0,0,0,0.25)] shrink-0 w-[766.547px]" data-node-id="1:603" data-name="image 401">
-            <img alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none rounded-[16px] size-full" src={imgImage401} />
+          <div className="h-[582.498px] relative rounded-[16px] shrink-0 w-[766.547px]" data-node-id="1:603" data-name="image 401">
+            <img alt="" className="figma-layer-with-shadow" src={imgImage401} />
           </div>
           <div className="flex flex-[1_0_0] flex-row items-center self-stretch" data-node-id="1:604">
             <div className="[word-break:break-word] content-stretch flex flex-[1_0_0] flex-col gap-[32px] h-full items-start justify-center min-w-px relative text-[#161616]">
@@ -236,10 +237,8 @@ export default function RetailerSaas() {
                 </div>
               </div>
               <div className="content-stretch flex h-[552px] items-center justify-center overflow-clip px-[64px] py-[36px] relative rounded-[14.858px] shrink-0 w-[595px]" data-node-id="1:612">
-                <div className="h-[339.68px] relative rounded-[16px] shadow-[0px_4px_12px_0px_rgba(0,0,0,0.25)] shrink-0 w-[594.324px]" data-node-id="1:613" data-name="image 389">
-                  <div className="absolute inset-0 overflow-hidden pointer-events-none rounded-[16px]">
-                    <img alt="" className="absolute h-[110.53%] left-[-6.22%] max-w-none top-[-3.49%] w-[109.45%]" src={imgImage389} />
-                  </div>
+                <div className="h-[339.68px] relative rounded-[16px] shrink-0 w-[594.324px]" data-node-id="1:613" data-name="image 389">
+                  <img alt="" className="figma-layer-with-shadow" src={imgImage389} style={{ left: "-0.34px", width: "calc(100% + 0.68px)" }} />
                 </div>
               </div>
             </div>
@@ -273,15 +272,11 @@ export default function RetailerSaas() {
           </div>
           <div className="bg-white content-stretch flex flex-[1_0_0] flex-col items-center justify-center min-w-px overflow-clip px-[64px] py-[36px] relative rounded-[14.858px]" data-node-id="1:625">
             <div className="content-stretch flex flex-col gap-[26px] items-start relative shrink-0 w-[568.117px]" data-node-id="1:626">
-              <div className="aspect-[568.1171875/278.75482177734375] relative rounded-[16px] shadow-[0px_4px_12px_0px_rgba(0,0,0,0.25)] shrink-0 w-full" data-node-id="1:627" data-name="image 391">
-                <div className="absolute inset-0 overflow-hidden pointer-events-none rounded-[16px]">
-                  <img alt="" className="absolute h-full left-0 max-w-none top-0 w-[222.42%]" src={imgImage391} />
-                </div>
+              <div className="aspect-[568.1171875/278.75482177734375] relative rounded-[16px] shrink-0 w-full" data-node-id="1:627" data-name="image 391">
+                <img alt="" className="figma-layer-with-shadow" src={imgImage391} />
               </div>
-              <div className="aspect-[624.79296875/278.75482177734375] relative rounded-[16px] shadow-[0px_4px_12px_0px_rgba(0,0,0,0.25)] shrink-0 w-full" data-node-id="1:628" data-name="image 390">
-                <div className="absolute inset-0 overflow-hidden pointer-events-none rounded-[16px]">
-                  <img alt="" className="absolute h-full left-[-102.24%] max-w-none top-0 w-[202.24%]" src={imgImage391} />
-                </div>
+              <div className="aspect-[624.79296875/278.75482177734375] relative rounded-[16px] shrink-0 w-full" data-node-id="1:628" data-name="image 390">
+                <img alt="" className="figma-layer-with-shadow" src={imgImage390} />
               </div>
             </div>
           </div>
@@ -317,13 +312,13 @@ export default function RetailerSaas() {
               </div>
             </div>
           </div>
-          <div className="h-[631.012px] relative rounded-[16px] shadow-[0px_4px_12px_0px_rgba(0,0,0,0.25)] shrink-0 w-[504.989px]" data-node-id="1:640" data-name="image 402">
-            <img alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none rounded-[16px] size-full" src={imgImage402} />
+          <div className="h-[631.012px] relative rounded-[16px] shrink-0 w-[504.989px]" data-node-id="1:640" data-name="image 402">
+            <img alt="" className="figma-layer-with-shadow" src={imgImage402} />
           </div>
         </div>
         <div className="bg-white content-stretch flex gap-[32px] items-center p-[24px] relative rounded-[16px] shrink-0 w-full" data-node-id="1:641">
-          <div className="h-[336.737px] relative rounded-[16px] shadow-[0px_4px_12px_0px_rgba(0,0,0,0.25)] shrink-0 w-[505.105px]" data-node-id="1:642" data-name="image 403">
-            <img alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none rounded-[16px] size-full" src={imgImage403} />
+          <div className="h-[336.737px] relative rounded-[16px] shrink-0 w-[505.105px]" data-node-id="1:642" data-name="image 403">
+            <img alt="" className="figma-layer-with-shadow" src={imgImage403} />
           </div>
           <div className="content-stretch flex flex-col gap-[16px] items-end relative shrink-0" data-node-id="1:643">
             <p className="[word-break:break-word] font-overpass font-bold leading-[normal] relative shrink-0 text-[#161616] text-[36px] whitespace-nowrap" data-node-id="1:644">
@@ -361,8 +356,8 @@ export default function RetailerSaas() {
               </div>
             </div>
           </div>
-          <div className="h-[340.667px] relative rounded-[16px] shadow-[0px_4px_12px_0px_rgba(0,0,0,0.25)] shrink-0 w-[511px]" data-node-id="1:654" data-name="image 404">
-            <img alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none rounded-[16px] size-full" src={imgImage404} />
+          <div className="h-[340.667px] relative rounded-[16px] shrink-0 w-[511px]" data-node-id="1:654" data-name="image 404">
+            <img alt="" className="figma-layer-with-shadow" src={imgImage404} />
           </div>
         </div>
         <div className="bg-white content-stretch flex gap-[32px] items-center p-[24px] relative rounded-[16px] shrink-0 w-full" data-node-id="1:655">
@@ -400,10 +395,8 @@ export default function RetailerSaas() {
           </div>
           <div className="aspect-[745/494] content-stretch flex flex-col items-start overflow-clip relative rounded-[42px] shrink-0 w-full" data-node-id="1:667">
             <div className="content-stretch flex flex-[1_0_0] flex-col items-center min-h-px overflow-clip relative w-full" data-node-id="1:668">
-              <div className="aspect-[745/494] relative rounded-[55px] shadow-[0px_3.148px_9.445px_0px_rgba(0,0,0,0.25)] shrink-0 w-full" data-node-id="1:669" data-name="website-optimized 1">
-                <div className="absolute inset-0 overflow-hidden pointer-events-none rounded-[55px]">
-                  <img alt="" className="absolute h-[127.05%] left-[-24.86%] max-w-none top-[-11.39%] w-[149.72%]" src={imgWebsiteOptimized1} />
-                </div>
+              <div className="aspect-[745/494] relative rounded-[55px] shrink-0 w-full" data-node-id="1:669" data-name="website-optimized 1">
+                <img alt="" className="absolute inset-0 size-full pointer-events-none" src={imgWebsiteOptimized1} />
               </div>
             </div>
           </div>

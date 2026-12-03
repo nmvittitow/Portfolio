@@ -5,6 +5,7 @@ const imgImage366 = `${import.meta.env.BASE_URL}assets/design-system-image366.pn
 const imgImage369 = `${import.meta.env.BASE_URL}assets/design-system-image369.png`;
 const imgImage365 = `${import.meta.env.BASE_URL}assets/design-system-image365.png`;
 const imgImage370 = `${import.meta.env.BASE_URL}assets/design-system-image370.png`;
+const imgImage373Detail = `${import.meta.env.BASE_URL}assets/design-system-image373-detail.png`;
 const imgImage373 = `${import.meta.env.BASE_URL}assets/design-system-image373.png`;
 const imgImage372 = `${import.meta.env.BASE_URL}assets/design-system-image372.png`;
 const imgImage371 = `${import.meta.env.BASE_URL}assets/design-system-image371.png`;
@@ -203,11 +204,11 @@ export default function DesignSystem() {
             </div>
           </div>
           <div className="content-stretch flex flex-[1_0_0] flex-col gap-[8px] items-center min-w-px overflow-clip relative rounded-[14.858px]" data-node-id="1:219">
-            <div className="h-[235.837px] relative rounded-[16px] shadow-[0px_4px_12px_0px_rgba(0,0,0,0.25)] shrink-0 w-[424px]" data-node-id="1:220" data-name="image 366">
-              <img alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none rounded-[16px] size-full" src={imgImage366} />
+            <div className="h-[235.837px] relative rounded-[16px] shrink-0 w-[424px]" data-node-id="1:220" data-name="image 366">
+              <img alt="" className="figma-layer-with-shadow" src={imgImage366} style={{ top: 0, height: "calc(100% + 16px)" }} />
             </div>
-            <div className="h-[271.598px] relative rounded-[16px] shadow-[0px_4px_12px_0px_rgba(0,0,0,0.25)] shrink-0 w-[424px]" data-node-id="1:221" data-name="image 369">
-              <img alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none rounded-[16px] size-full" src={imgImage369} />
+            <div className="h-[271.598px] relative rounded-[16px] shrink-0 w-[424px]" data-node-id="1:221" data-name="image 369">
+              <img alt="" className="figma-layer-with-shadow" src={imgImage369} style={{ height: "calc(100% + 8px)" }} />
             </div>
           </div>
         </div>
@@ -246,9 +247,7 @@ export default function DesignSystem() {
               </div>
               <div className="content-stretch flex h-[552px] items-center justify-center overflow-clip px-[64px] py-[36px] relative rounded-[14.858px] shrink-0 w-[595px]" data-node-id="1:227">
                 <div className="h-[539.931px] relative shrink-0 w-[483.555px]" data-node-id="1:228" data-name="image 365">
-                  <div className="absolute inset-0 overflow-hidden pointer-events-none">
-                    <img alt="" className="absolute h-full left-[-1.86%] max-w-none top-0 w-[126%]" src={imgImage365} />
-                  </div>
+                  <img alt="" className="absolute inset-0 size-full pointer-events-none" src={imgImage365} />
                 </div>
               </div>
             </div>
@@ -257,25 +256,21 @@ export default function DesignSystem() {
         <div className="content-stretch flex gap-[32px] items-center justify-end relative shrink-0 w-full" data-node-id="1:229">
           <div className="h-[636.275px] relative rounded-[16px] shrink-0 w-[517.753px]" data-node-id="1:230">
             <div className="absolute content-stretch flex flex-col items-center left-[0.13px] overflow-clip p-[16.635px] rounded-[7.724px] top-0" data-node-id="1:231">
-              <div className="h-[281.035px] relative rounded-[16px] shadow-[0px_4px_12px_0px_rgba(0,0,0,0.25)] shrink-0 w-[346.286px]" data-node-id="1:232" data-name="image 370">
-                <div className="absolute inset-0 overflow-hidden pointer-events-none rounded-[16px]">
-                  <img alt="" className="absolute h-[102.79%] left-[-2.27%] max-w-none top-[-1.86%] w-[103.13%]" src={imgImage370} />
-                </div>
+              <div className="h-[281.035px] relative rounded-[16px] shrink-0 w-[346.286px]" data-node-id="1:232" data-name="image 370">
+                <img alt="" className="figma-layer-with-shadow" src={imgImage370} />
               </div>
             </div>
             <div className="absolute content-stretch flex flex-col items-center left-[0.13px] overflow-clip p-[25.959px] rounded-[12.053px] top-[331.88px]" data-node-id="1:233">
-              <div className="h-[252.531px] relative rounded-[16px] shadow-[0px_4px_12px_0px_rgba(0,0,0,0.25)] shrink-0 w-[327.637px]" data-node-id="1:234" data-name="image 373">
-                <img alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none rounded-[16px] size-full" src={imgImage373} />
+              <div className="h-[252.531px] relative rounded-[16px] shrink-0 w-[327.637px]" data-node-id="1:234" data-name="image 373">
+                <img alt="" className="figma-layer-with-shadow" src={imgImage373} />
               </div>
             </div>
             <div className="absolute content-stretch flex flex-col gap-[7.688px] items-center left-[388.43px] overflow-clip p-[24.601px] rounded-[11.423px] top-[1.25px]" data-node-id="1:235">
-              <div className="h-[250.565px] relative rounded-[8px] shadow-[0px_4px_12px_0px_rgba(0,0,0,0.25)] shrink-0 w-[81.579px]" data-node-id="1:236" data-name="image 372">
-                <img alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none rounded-[8px] size-full" src={imgImage372} />
+              <div className="h-[250.565px] relative rounded-[8px] shrink-0 w-[81.579px]" data-node-id="1:236" data-name="image 372">
+                <img alt="" className="figma-layer-with-shadow" src={imgImage372} />
               </div>
-              <div className="h-[327.627px] relative rounded-[8px] shadow-[0px_4px_12px_0px_rgba(0,0,0,0.25)] shrink-0 w-[81.579px]" data-node-id="1:237" data-name="image 371">
-                <div className="absolute inset-0 overflow-hidden pointer-events-none rounded-[8px]">
-                  <img alt="" className="absolute h-full left-0 max-w-none top-0 w-[177.39%]" src={imgImage371} />
-                </div>
+              <div className="h-[327.627px] relative rounded-[8px] shrink-0 w-[81.579px]" data-node-id="1:237" data-name="image 371">
+                <img alt="" className="figma-layer-with-shadow" src={imgImage371} />
               </div>
             </div>
           </div>
@@ -326,17 +321,17 @@ export default function DesignSystem() {
                 <div className="h-[445px] relative w-[572px]">
                   <div className="absolute left-[0.07px] size-[571.961px] top-[0.16px]" data-node-id="1:247">
                     <div className="absolute inset-[2.45%_8.39%_24.65%_8.39%]">
-                      <img alt="" className="block max-w-none size-full" src={imgPolygon3} />
+                      <img alt="" className="block max-w-none size-full rotate-180" src={imgPolygon3} />
                     </div>
                   </div>
                   <div className="absolute h-[177.362px] left-[184.16px] top-0 w-[203.676px]" data-node-id="1:248">
                     <div className="absolute inset-[9.1%_0_0_0]">
-                      <img alt="" className="block max-w-none size-full" src={imgPolygon4} />
+                      <img alt="" className="block max-w-none size-full rotate-180" src={imgPolygon4} />
                     </div>
                   </div>
                   <div className="absolute h-[145.302px] left-[38.33px] top-[283.36px] w-[495.333px]" data-node-id="1:249">
                     <div className="absolute inset-[0_2.34%_0_2.35%]">
-                      <img alt="" className="block max-w-none size-full" src={imgPolygon5} />
+                      <img alt="" className="block max-w-none size-full rotate-180" src={imgPolygon5} />
                     </div>
                   </div>
                   <div className="absolute flex items-center justify-center left-[222px] top-[341.51px]" data-node-id="1:250">
@@ -368,20 +363,14 @@ export default function DesignSystem() {
             </div>
           </div>
           <div className="content-stretch flex flex-col gap-[26.082px] items-start relative shrink-0 w-[542.48px]" data-node-id="1:254">
-            <div className="h-[65.282px] relative rounded-[16px] shadow-[0px_4px_12px_0px_rgba(0,0,0,0.25),0px_3.598px_10.793px_0px_rgba(0,0,0,0.25)] shrink-0 w-[381.296px]" data-node-id="1:255" data-name="image 335">
-              <div className="absolute inset-0 overflow-hidden pointer-events-none rounded-[16px]">
-                <img alt="" className="absolute h-[1613.64%] left-[-49.82%] max-w-none top-[-893.9%] w-[159.8%]" src={imgImage335} />
-              </div>
+            <div className="h-[65.282px] relative rounded-[16px] shrink-0 w-[381.296px]" data-node-id="1:255" data-name="image 335">
+              <img alt="" className="figma-layer-with-shadow" src={imgImage335} />
             </div>
-            <div className="aspect-[564/52] relative rounded-[16px] shadow-[0px_4px_12px_0px_rgba(0,0,0,0.25),0px_3.598px_10.793px_0px_rgba(0,0,0,0.25)] shrink-0 w-full" data-node-id="1:256" data-name="image 334">
-              <div className="absolute inset-0 overflow-hidden pointer-events-none rounded-[16px]">
-                <img alt="" className="absolute h-[1091.19%] left-[-17.91%] max-w-none top-[-30.77%] w-[121.45%]" src={imgImage334} />
-              </div>
+            <div className="aspect-[564/52] relative rounded-[16px] shrink-0 w-full" data-node-id="1:256" data-name="image 334">
+              <img alt="" className="figma-layer-with-shadow" src={imgImage334} />
             </div>
-            <div className="aspect-[530.77734375/407.11328125] relative rounded-[16px] shadow-[0px_4px_12px_0px_rgba(0,0,0,0.25)] shrink-0 w-full" data-node-id="1:257" data-name="image 373">
-              <div className="absolute inset-0 overflow-hidden pointer-events-none rounded-[16px]">
-                <img alt="" className="absolute h-[102.7%] left-[-1.37%] max-w-none top-[-1.05%] w-[102.2%]" src={imgImage373} />
-              </div>
+            <div className="aspect-[530.77734375/407.11328125] relative rounded-[16px] shrink-0 w-full" data-node-id="1:257" data-name="image 373">
+              <img alt="" className="figma-layer-with-shadow" src={imgImage373Detail} />
             </div>
           </div>
         </div>
@@ -434,7 +423,7 @@ export default function DesignSystem() {
               <div className="-scale-y-100 flex-none rotate-180">
                 <div className="h-[24.319px] relative w-[86.769px]">
                   <div className="absolute inset-[-1.41%_-0.39%_-7.5%_-2.1%]">
-                    <img alt="" className="block max-w-none size-full" src={imgVector294} />
+                    <img alt="" className="block max-w-none size-full -scale-x-100" src={imgVector294} />
                   </div>
                 </div>
               </div>
@@ -443,7 +432,7 @@ export default function DesignSystem() {
               <div className="flex-none rotate-180">
                 <div className="h-[24.319px] relative w-[86.769px]">
                   <div className="absolute inset-[-1.41%_-0.39%_-7.5%_-2.1%]">
-                    <img alt="" className="block max-w-none size-full" src={imgVector294} />
+                    <img alt="" className="block max-w-none size-full -scale-x-100" src={imgVector294} />
                   </div>
                 </div>
               </div>
@@ -545,8 +534,8 @@ export default function DesignSystem() {
             </div>
           </div>
           <div className="bg-white content-stretch flex flex-[1_0_0] flex-col items-center justify-center min-w-px overflow-clip px-[64px] py-[36px] relative rounded-[14.858px]" data-node-id="1:297">
-            <div className="h-[313.938px] relative rounded-[16px] shadow-[0px_4px_12px_0px_rgba(0,0,0,0.25)] shrink-0 w-[648px]" data-node-id="1:298" data-name="image 374">
-              <img alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none rounded-[16px] size-full" src={imgImage374} />
+            <div className="h-[313.938px] relative rounded-[16px] shrink-0 w-[648px]" data-node-id="1:298" data-name="image 374">
+              <img alt="" className="figma-layer-with-shadow" src={imgImage374} style={{ left: 0, width: "100%" }} />
             </div>
           </div>
         </div>
@@ -582,19 +571,15 @@ export default function DesignSystem() {
             </div>
           </div>
           <div className="content-stretch flex flex-col items-center relative shrink-0 w-[441.34px]" data-node-id="1:310">
-            <div className="h-[102.74px] relative rounded-[16px] shadow-[0px_4px_12px_0px_rgba(0,0,0,0.25)] shrink-0 w-full" data-node-id="1:311" data-name="image 354">
-              <div className="absolute inset-0 overflow-hidden pointer-events-none rounded-[16px]">
-                <img alt="" className="absolute left-[-3.57%] max-w-none size-[105.82%] top-[-2.91%]" src={imgImage354} />
-              </div>
+            <div className="h-[102.74px] relative rounded-[16px] shrink-0 w-full" data-node-id="1:311" data-name="image 354">
+              <img alt="" className="figma-layer-with-shadow" src={imgImage354} />
             </div>
           </div>
         </div>
         <div className="bg-white content-stretch flex gap-[32px] items-center p-[24px] relative rounded-[16px] shrink-0" data-node-id="1:312">
           <div className="content-stretch flex flex-col items-center relative shrink-0 w-[441.34px]" data-node-id="1:313">
-            <div className="h-[104.146px] relative rounded-[16px] shadow-[0px_4px_12px_0px_rgba(0,0,0,0.25)] shrink-0 w-[441.338px]" data-node-id="1:314" data-name="image 405">
-              <div className="absolute inset-0 overflow-hidden pointer-events-none rounded-[16px]">
-                <img alt="" className="absolute h-[238.5%] left-0 max-w-none top-[-138.5%] w-full" src={imgImage405} />
-              </div>
+            <div className="h-[104.146px] relative rounded-[16px] shrink-0 w-[441.338px]" data-node-id="1:314" data-name="image 405">
+              <img alt="" className="figma-layer-with-shadow" src={imgImage405} />
             </div>
           </div>
           <div className="content-stretch flex flex-col gap-[16px] items-end relative shrink-0" data-node-id="1:315">
@@ -634,8 +619,8 @@ export default function DesignSystem() {
             </div>
           </div>
           <div className="content-stretch flex flex-col items-center relative shrink-0 w-[441.34px]" data-node-id="1:326">
-            <div className="aspect-[2146/524] relative rounded-[16px] shadow-[0px_4px_12px_0px_rgba(0,0,0,0.25)] shrink-0 w-full" data-node-id="1:327" data-name="image 355">
-              <img alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none rounded-[16px] size-full" src={imgImage355} />
+            <div className="aspect-[2146/524] relative rounded-[16px] shrink-0 w-full" data-node-id="1:327" data-name="image 355">
+              <img alt="" className="figma-layer-with-shadow" src={imgImage355} />
             </div>
           </div>
         </div>
