@@ -94,7 +94,6 @@ export default function Home() {
             </div>
             <figure className="intro-portrait">
               <div className="portrait-stage">
-                <span className="portrait-marker" aria-hidden="true" />
                 <img src={portrait} alt="Nicholas Vittitow" fetchPriority="high" />
               </div>
               <figcaption>2+ years of design experience</figcaption>
