@@ -297,7 +297,7 @@ export default function Home() {
             </div>
           </div>
         </div>
-        <div className="project-card bg-[#1d72cb] border border-[#6dabeb] border-solid content-stretch drop-shadow-[0px_8px_8px_rgba(89,186,227,0.25)] flex h-[450px] items-start justify-between p-[32px] relative rounded-[16px] shrink-0 w-[1200px]" data-node-id="1:132" data-name="Project">
+        <div className="project-card bg-[#1d72cb] border border-[#6dabeb] border-solid content-stretch drop-shadow-[0px_8px_8px_rgba(89,186,227,0.25)] flex h-[450px] items-start justify-between p-[32px] relative rounded-[16px] shrink-0 w-full" data-node-id="1:132" data-name="Project">
           <div className="project-copy content-stretch flex flex-[1_0_0] flex-col gap-[32px] h-full items-start min-w-px relative" data-node-id="1:133" data-name="Project context">
             <h3 className="[word-break:break-word] font-overpass font-bold leading-[normal] min-w-full relative shrink-0 text-[#f8f9fc] text-[32px] w-[min-content]" data-node-id="1:134">
               KwikKart Brand Bible
@@ -321,7 +321,7 @@ export default function Home() {
           </div>
         </div>
       </section>
-      <footer className="bg-[#1d72cb] content-stretch flex flex-col gap-[24px] items-center justify-center overflow-clip pb-[10px] pt-[120px] px-[24px] relative shadow-[0px_8px_16px_0px_rgba(89,186,227,0.25)] shrink-0 w-[1440px]" data-node-id="1:142" data-name="Navbar">
+      <footer className="bg-[#1d72cb] content-stretch flex flex-col gap-[24px] items-center justify-center overflow-clip pb-[10px] pt-[120px] px-[24px] relative shadow-[0px_8px_16px_0px_rgba(89,186,227,0.25)] shrink-0 w-full" data-node-id="1:142" data-name="Navbar">
         <div className="border-b border-solid border-white content-stretch flex gap-[120px] items-center pb-[16px] relative shrink-0" data-node-id="1:143">
           <div className="content-stretch flex flex-col items-start relative shrink-0 w-[253.875px]" data-node-id="1:144">
             <p className="[word-break:break-word] font-bartle leading-[normal] not-italic relative shrink-0 text-[96px] text-center text-white w-full" data-node-id="1:145">

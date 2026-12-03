@@ -457,7 +457,7 @@ export default function RetailerSaas() {
           </div>
         </div>
       </main>
-      <footer className="bg-[#1d72cb] content-stretch flex flex-col gap-[24px] items-center justify-center overflow-clip pb-[10px] pt-[120px] px-[24px] relative shadow-[0px_8px_16px_0px_rgba(89,186,227,0.25)] shrink-0 w-[1440px]" data-node-id="1:690" data-name="Navbar">
+      <footer className="bg-[#1d72cb] content-stretch flex flex-col gap-[24px] items-center justify-center overflow-clip pb-[10px] pt-[120px] px-[24px] relative shadow-[0px_8px_16px_0px_rgba(89,186,227,0.25)] shrink-0 w-full" data-node-id="1:690" data-name="Navbar">
         <div className="border-b border-solid border-white content-stretch flex gap-[120px] items-center pb-[16px] relative shrink-0" data-node-id="1:691">
           <div className="content-stretch flex flex-col items-start relative shrink-0 w-[253.875px]" data-node-id="1:692">
             <p className="[word-break:break-word] font-bartle leading-[normal] not-italic relative shrink-0 text-[96px] text-center text-white w-full" data-node-id="1:693">
