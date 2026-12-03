@@ -21,7 +21,7 @@ export default function RetailerSaas() {
   return (
     <div className="portfolio-page portfolio-case bg-white content-stretch flex flex-col items-center relative size-full" data-node-id="1:545" data-name="Desktop - 13">
       <SiteHeader />
-      <div className="case-hero bg-[#1d72cb] content-stretch flex gap-[48px] h-[800px] items-center justify-center pb-[21px] pl-[24px] relative shrink-0 w-full" data-node-id="1:555" data-name="50">
+      <div className="case-hero case-hero-retailer bg-[#1d72cb] content-stretch flex gap-[48px] h-[800px] items-center justify-center pb-[21px] pl-[24px] relative shrink-0 w-full" data-node-id="1:555" data-name="50">
         <div className="content-stretch flex flex-[1_0_0] flex-col gap-[10px] items-center justify-center min-w-px relative" data-node-id="1:556">
           <h1 className="hero-title" data-node-id="1:557">KwikKart Retailer SaaS</h1>
           <a href="#case-study" className="bg-[#f8f9fc] border border-[#1d72cb] border-solid content-stretch flex gap-[16px] h-[40px] items-center px-[24px] py-[8px] relative rounded-[9999999px] shrink-0" data-node-id="1:558" data-name="Button">

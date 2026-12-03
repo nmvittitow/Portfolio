@@ -4,7 +4,6 @@
   --brand-paper: #f8f9fc;
   --brand-mist: #e8f3f9;
   --brand-line: #1d72cb33;
-  --brand-grid: #1d72cb13;
   --motion-ease: cubic-bezier(0.22, 1, 0.36, 1);
 }
 
@@ -77,20 +76,15 @@
   border-bottom: 1px solid var(--brand-line);
 }
 
-.intro::before,
-.case-hero::before {
+.intro::before {
   position: absolute;
   z-index: -1;
-  inset: 0;
+  inset: -32% -16% -48% 45%;
+  border: 1px solid var(--brand-line);
+  border-radius: 50%;
+  background: radial-gradient(ellipse at center, #1d72cb1a, transparent 68%);
   content: "";
   pointer-events: none;
-  background-image: linear-gradient(to right, var(--brand-grid) 1px, transparent 1px),
-    linear-gradient(to bottom, var(--brand-grid) 1px, transparent 1px);
-  background-size: 2.75rem 2.75rem;
-}
-
-.intro::before {
-  mask-image: linear-gradient(to right, transparent 18%, black 85%);
 }
 
 .intro-layout {
@@ -558,8 +552,12 @@
 }
 
 .case-hero::before {
-  --brand-grid: #f8f9fc24;
-  mask-image: linear-gradient(to right, transparent 8%, black 100%);
+  position: absolute;
+  z-index: -1;
+  inset: 0;
+  background: radial-gradient(ellipse at 80% 48%, #e8f3f929, transparent 57%);
+  content: "";
+  pointer-events: none;
 }
 
 .case-hero > :first-child {
@@ -575,6 +573,7 @@
 
 .case-hero .hero-visual {
   position: relative;
+  isolation: isolate;
   width: min(100%, 38rem);
   min-width: 0;
   max-width: 100%;
@@ -589,14 +588,50 @@
   aspect-ratio: var(--figure-ratio);
 }
 
-.case-hero .hero-visual::before {
+.case-hero .hero-visual::before,
+.case-hero .hero-visual::after {
   position: absolute;
   z-index: -1;
-  inset: 6% 0;
+  inset: 8% 6%;
   border: 1px solid #e8f3f966;
-  border-radius: 0.75rem;
-  background: #f8f9fc0d;
+  border-radius: 1rem;
+  background: #e8f3f910;
   content: "";
+  pointer-events: none;
+}
+
+.case-hero .hero-visual::after {
+  background: transparent;
+}
+
+.case-hero-system .hero-visual::before {
+  transform: translate(-4%, 3%) rotate(-6deg);
+}
+
+.case-hero-system .hero-visual::after {
+  transform: translate(4%, -3%) rotate(6deg);
+}
+
+.case-hero-tablet .hero-visual::before {
+  inset: 12% 4%;
+  border-radius: 1.6rem;
+  transform: translate(-3%, -5%) skewY(8deg);
+}
+
+.case-hero-tablet .hero-visual::after {
+  inset: 12% 4%;
+  border-radius: 1.6rem;
+  transform: translate(3%, 8%) skewY(8deg);
+}
+
+.case-hero-retailer .hero-visual::before {
+  inset: 6% 2%;
+  border-radius: 50%;
+}
+
+.case-hero-retailer .hero-visual::after {
+  inset: 0 -4%;
+  border-radius: 50%;
 }
 
 .case-study {

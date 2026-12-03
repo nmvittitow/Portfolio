@@ -37,7 +37,7 @@ export default function DesignSystem() {
   return (
     <div className="portfolio-page portfolio-case bg-white content-stretch flex flex-col items-center relative size-full" data-node-id="1:160" data-name="Desktop - 10">
       <SiteHeader />
-      <div className="case-hero bg-[#1d72cb] content-stretch flex gap-[48px] h-[800px] items-center justify-center pb-[21px] relative shrink-0 w-full" data-node-id="1:170" data-name="49">
+      <div className="case-hero case-hero-system bg-[#1d72cb] content-stretch flex gap-[48px] h-[800px] items-center justify-center pb-[21px] relative shrink-0 w-full" data-node-id="1:170" data-name="49">
         <div className="content-stretch flex flex-[1_0_0] flex-col gap-[10px] items-center justify-center min-w-px relative" data-node-id="1:171">
           <h1 className="hero-title" data-node-id="1:172">KwikKart Design System</h1>
           <a href="#case-study" className="bg-[#f8f9fc] border border-[#1d72cb] border-solid content-stretch flex gap-[16px] h-[40px] items-center px-[24px] py-[8px] relative rounded-[9999999px] shrink-0" data-node-id="1:173" data-name="Button">
@@ -450,11 +450,7 @@ export default function DesignSystem() {
                   <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgEye} />
                 </div>
                 <div className="[word-break:break-word] flex-[1_0_0] font-overpass font-normal leading-[0] min-h-px min-w-full relative text-[0px] text-center text-white w-[min-content]" data-node-id="1:285">
-                  <ol className="list-decimal mb-0" start="1">
-                    <li className="ms-[calc(var(--list-marker-font-size,0)*1.5*1)]">
-                      <span className="[word-break:break-word] font-overpass font-bold leading-[normal] text-[#161616] text-[20px]">Foundational Building Blocks (Primitives):</span>
-                    </li>
-                  </ol>
+                  <h3 className="font-overpass font-bold leading-normal text-[#161616] text-[20px]">Foundational Building Blocks (Primitives):</h3>
                   <p className="leading-[normal] mb-0 text-[22.971px] whitespace-pre-wrap">​</p>
                   <p className="leading-[normal] mb-0 text-[#161616] text-[16px] whitespace-pre-wrap">Establish the core visual language.</p>
                   <p className="leading-[normal] mb-0 text-[22.971px] whitespace-pre-wrap">​</p>
@@ -466,11 +462,7 @@ export default function DesignSystem() {
                   <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgDashboard} />
                 </div>
                 <div className="[word-break:break-word] font-overpass font-normal leading-[0] min-w-full relative shrink-0 text-[0px] text-center text-white w-[min-content]" data-node-id="1:288">
-                  <ol className="list-decimal mb-0" start="2">
-                    <li className="leading-[normal] ms-[calc(var(--list-marker-font-size,0)*1.5*1)] text-[#161616] text-[20px]">
-                      <span className="[word-break:break-word] font-overpass font-bold">Components and Patterns</span>:
-                    </li>
-                  </ol>
+                  <h3 className="font-overpass font-bold leading-normal text-[#161616] text-[20px]">Components and Patterns:</h3>
                   <p className="leading-[normal] mb-0 text-[22.971px] whitespace-pre-wrap">​</p>
                   <p className="leading-[normal] mb-0 text-[22.971px] whitespace-pre-wrap">​</p>
                   <p className="leading-[normal] mb-0 text-[#161616] text-[16px] whitespace-pre-wrap">Translate foundations into reusable UI elements.</p>
@@ -484,11 +476,7 @@ export default function DesignSystem() {
                   <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgBox} />
                 </div>
                 <div className="[word-break:break-word] flex-[1_0_0] font-overpass font-normal leading-[0] min-h-px min-w-full relative text-[0px] text-center text-white w-[min-content]" data-node-id="1:291">
-                  <ol className="list-decimal mb-0" start="3">
-                    <li className="leading-[normal] ms-[calc(var(--list-marker-font-size,0)*1.5*1)] text-[#161616] text-[20px]">
-                      <span className="[word-break:break-word] font-overpass font-bold">Product Specific Components</span>:
-                    </li>
-                  </ol>
+                  <h3 className="font-overpass font-bold leading-normal text-[#161616] text-[20px]">Product Specific Components:</h3>
                   <p className="leading-[normal] mb-0 text-[22.971px] whitespace-pre-wrap">​</p>
                   <p className="leading-[normal] mb-0 text-[#161616] text-[16px] whitespace-pre-wrap">Build complex, purpose-driven experiences.</p>
                   <p className="leading-[normal] mb-0 text-[16px] whitespace-pre-wrap">​</p>
