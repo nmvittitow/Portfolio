@@ -5,6 +5,10 @@
   --font-bartle: "BBH Bartle", sans-serif;
 }
 
+html {
+  scroll-padding-top: 4rem;
+}
+
 body {
   background: #f8f9fc;
   color: #161616;
@@ -12,6 +16,12 @@ body {
 
 #app {
   container: portfolio / inline-size;
+}
+
+.portfolio-page > header {
+  position: sticky;
+  top: 0;
+  z-index: 10;
 }
 
 .scalable-artwork,
