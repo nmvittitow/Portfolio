@@ -1,4 +1,5 @@
 import React from 'react';
+import ScalableArtwork from './ScalableArtwork';
 
 const imgF129672BDa6E402590223064A850764D4 = `${import.meta.env.BASE_URL}assets/employee-tablet-f129672-bda6-e402590223064-a850764-d4.png`;
 const imgCheckoutWorkflow1 = `${import.meta.env.BASE_URL}assets/employee-tablet-checkout-workflow1.png`;
@@ -48,9 +49,9 @@ export default function EmployeeTablet() {
           </div>
         </div>
       </header>
-      <div className="bg-[#1d72cb] content-stretch flex gap-[48px] h-[800px] items-center justify-center pb-[21px] pl-[24px] relative shrink-0 w-full" data-node-id="1:386" data-name="50">
+      <div className="case-hero bg-[#1d72cb] content-stretch flex gap-[48px] h-[800px] items-center justify-center pb-[21px] pl-[24px] relative shrink-0 w-full" data-node-id="1:386" data-name="50">
         <div className="content-stretch flex flex-[1_0_0] flex-col gap-[10px] items-center justify-center min-w-px relative" data-node-id="1:387">
-          <p className="[word-break:break-word] font-bartle leading-[normal] min-w-full not-italic relative shrink-0 text-[#e8f3f9] text-[56px] text-center w-[min-content]" data-node-id="1:388">
+          <p className="hero-title [word-break:break-word] font-bartle leading-[normal] min-w-full not-italic relative shrink-0 text-[#e8f3f9] text-[56px] text-center w-[min-content]" data-node-id="1:388">
             KwikKart Employee Tablet
           </p>
           <a href="#case-study" className="bg-[#f8f9fc] border border-[#1d72cb] border-solid content-stretch flex gap-[16px] h-[40px] items-center px-[24px] py-[8px] relative rounded-[9999999px] shrink-0" data-node-id="1:389" data-name="Button">
@@ -62,15 +63,15 @@ export default function EmployeeTablet() {
             </div>
           </a>
         </div>
-        <div className="h-[490.991px] relative shrink-0 w-[738.266px]" data-node-id="1:393" data-name="f129672b-da6e-4025-9022-3064a850764d 4">
+        <div className="hero-visual fluid-figure h-[490.991px] relative shrink-0 w-[738.266px]" style={{ "--figure-ratio": "738.266 / 490.991" }} data-node-id="1:393" data-name="f129672b-da6e-4025-9022-3064a850764d 4">
           <div className="absolute inset-0 overflow-hidden pointer-events-none">
             <img alt="" className="absolute inset-0 size-full" src={imgF129672BDa6E402590223064A850764D4} />
           </div>
         </div>
       </div>
-      <main id="case-study" className="bg-white content-stretch flex flex-col gap-[200px] items-center overflow-clip pt-[72px] px-[120px] relative shrink-0 w-full" data-node-id="1:394" data-name="Project section">
-        <div className="content-stretch flex items-center justify-between relative shrink-0 w-[1200px]" data-node-id="1:395">
-          <div className="[word-break:break-word] content-stretch flex flex-col gap-[8px] items-center leading-[normal] relative shrink-0 text-[#161616]" data-node-id="1:396">
+      <main id="case-study" className="case-study bg-white content-stretch flex flex-col gap-[200px] items-center overflow-clip pt-[72px] px-[120px] relative shrink-0 w-full" data-node-id="1:394" data-name="Project section">
+        <div className="case-intro content-stretch flex items-center justify-between relative shrink-0 w-[1200px]" data-node-id="1:395">
+          <div className="case-copy [word-break:break-word] content-stretch flex flex-col gap-[8px] items-center leading-[normal] relative shrink-0 text-[#161616]" data-node-id="1:396">
             <p className="font-overpass font-bold relative shrink-0 text-[32px] whitespace-nowrap" data-node-id="1:397">
               My Role
             </p>
@@ -78,7 +79,7 @@ export default function EmployeeTablet() {
               I designed intuitive, employee-facing tablet experiences using user-centered design principles, developing information architecture, user flows, wireframes, and interactive prototypes within Figma. My focus was on simplifying retail operations, reducing cognitive load, and transforming real-time shelf intelligence into efficient, actionable workflows.
             </p>
           </div>
-          <div className="content-stretch flex flex-col gap-[16px] items-end relative shrink-0" data-node-id="1:399">
+          <div className="case-meta content-stretch flex flex-col gap-[16px] items-end relative shrink-0" data-node-id="1:399">
             <div className="content-stretch flex flex-col items-start relative shrink-0 w-[109px]" data-node-id="1:400">
               <div className="content-stretch flex items-center justify-end py-[10px] relative shrink-0 w-full" data-node-id="1:401">
                 <div className="bg-[rgba(0,123,255,0.2)] border border-[#007bff] border-solid content-stretch flex gap-[10px] items-center pr-[4px] relative rounded-[4px] shrink-0" data-node-id="1:402">
@@ -131,20 +132,20 @@ export default function EmployeeTablet() {
             </div>
           </div>
         </div>
-        <div className="content-stretch flex gap-[48px] items-center justify-center relative shrink-0 w-[1200px]" data-node-id="1:421">
+        <div className="case-row content-stretch flex gap-[48px] items-center justify-center relative shrink-0 w-[1200px]" data-node-id="1:421">
           <div className="flex flex-[1_0_0] flex-row items-center self-stretch" data-node-id="1:422">
             <div className="[word-break:break-word] bg-[#1d72cb] content-stretch flex flex-[1_0_0] flex-col gap-[27px] h-full items-center leading-[normal] min-w-px p-[24px] relative rounded-[8px]">
-              <p className="font-bartle not-italic relative shrink-0 text-[#f8f9fc] text-[36px] w-full" data-node-id="1:423">
+              <p className="case-heading font-bartle not-italic relative shrink-0 text-[#f8f9fc] text-[36px] w-full" data-node-id="1:423">
                 Problem
               </p>
-              <p className="font-overpass font-bold relative shrink-0 text-[24px] text-white w-full" data-node-id="1:424">
+              <p className="case-body-large font-overpass font-bold relative shrink-0 text-[24px] text-white w-full" data-node-id="1:424">
                 Designing for Scalability and AI Integration.
               </p>
               <p className="font-overpass font-normal relative shrink-0 text-[16px] text-white w-full" data-node-id="1:425">{`Retail employees face fragmented workflows, limited operational visibility, and manual processes that make identifying and resolving issues a slow process. `}</p>
             </div>
           </div>
           <div className="[word-break:break-word] border border-[#007bff] border-solid content-stretch flex flex-[1_0_0] flex-col gap-[27px] items-start min-w-px p-[24px] relative rounded-[8px] text-[#161616]" data-node-id="1:426">
-            <p className="font-bartle leading-[normal] not-italic relative shrink-0 text-[36px] w-full" data-node-id="1:427">
+            <p className="case-heading font-bartle leading-[normal] not-italic relative shrink-0 text-[36px] w-full" data-node-id="1:427">
               Impact
             </p>
             <ul className="block font-overpass font-normal leading-[0] relative shrink-0 text-[16px] w-full" data-node-id="1:428">
@@ -173,7 +174,7 @@ export default function EmployeeTablet() {
             </ul>
           </div>
         </div>
-        <div className="content-stretch flex gap-[32px] items-center relative shrink-0 w-full" data-node-id="1:432">
+        <div className="case-row content-stretch flex gap-[32px] items-center relative shrink-0 w-full" data-node-id="1:432">
           <div className="content-stretch flex flex-col gap-[22px] items-start relative shrink-0 w-[670.789px]" data-node-id="1:433">
             <div className="aspect-[4096/1255] relative shrink-0 w-full" data-node-id="1:434" data-name="Checkout Workflow 1">
               <img alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgCheckoutWorkflow1} />
@@ -185,9 +186,9 @@ export default function EmployeeTablet() {
               <img alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgCartData1} />
             </div>
           </div>
-          <div className="flex flex-[1_0_0] flex-row items-center self-stretch" data-node-id="1:437">
+          <div className="case-copy flex flex-[1_0_0] flex-row items-center self-stretch" data-node-id="1:437">
             <div className="[word-break:break-word] content-stretch flex flex-[1_0_0] flex-col gap-[32px] h-full items-start justify-center min-w-px relative text-[#161616]">
-              <p className="font-overpass font-bold leading-[normal] relative shrink-0 text-[36px] w-full" data-node-id="1:438">
+              <p className="case-heading font-overpass font-bold leading-[normal] relative shrink-0 text-[36px] w-full" data-node-id="1:438">
                 Exploration / Audit Process
               </p>
               <div className="font-overpass font-normal leading-[0] relative shrink-0 text-[0px] w-full" data-node-id="1:439">
@@ -218,11 +219,11 @@ export default function EmployeeTablet() {
             </div>
           </div>
         </div>
-        <div className="content-stretch flex items-center pb-[21px] relative shrink-0 w-full" data-node-id="1:440" data-name="720">
+        <div className="case-outer-row content-stretch flex items-center pb-[21px] relative shrink-0 w-full" data-node-id="1:440" data-name="720">
           <div className="flex flex-[1_0_0] flex-row items-center self-stretch" data-node-id="1:441">
-            <div className="content-stretch flex flex-[1_0_0] gap-[32px] h-full items-center min-w-px py-[32px] relative">
-              <div className="content-stretch flex flex-[1_0_0] flex-col gap-[32px] items-start min-w-px relative" data-node-id="1:442">
-                <p className="[word-break:break-word] font-overpass font-bold leading-[normal] relative shrink-0 text-[#161616] text-[36px] w-full" data-node-id="1:443">
+            <div className="case-row-inner content-stretch flex flex-[1_0_0] gap-[32px] h-full items-center min-w-px py-[32px] relative">
+              <div className="case-copy content-stretch flex flex-[1_0_0] flex-col gap-[32px] items-start min-w-px relative" data-node-id="1:442">
+                <p className="case-heading [word-break:break-word] font-overpass font-bold leading-[normal] relative shrink-0 text-[#161616] text-[36px] w-full" data-node-id="1:443">
                   Discoverability / Exploration
                 </p>
                 <li className="ms-[calc(var(--list-marker-font-size,0)*1.5*0)]">
@@ -248,52 +249,54 @@ export default function EmployeeTablet() {
                   </ul>
                 </div>
               </div>
-              <div className="content-stretch flex h-[552px] items-center justify-center overflow-clip px-[64px] py-[36px] relative rounded-[14.858px] shrink-0 w-[595px]" data-node-id="1:446">
-                <div className="h-[505.645px] relative rounded-[16px] shrink-0 w-[542.164px]" data-node-id="1:447" data-name="image 382">
+              <div className="case-media-panel content-stretch flex h-[552px] items-center justify-center overflow-clip px-[64px] py-[36px] relative rounded-[14.858px] shrink-0 w-[595px]" data-node-id="1:446">
+                <div className="fluid-figure h-[505.645px] relative rounded-[16px] shrink-0 w-[542.164px]" style={{ "--figure-ratio": "542.164 / 505.645" }} data-node-id="1:447" data-name="image 382">
                   <img alt="" className="figma-layer-with-shadow" src={imgImage382} />
                 </div>
               </div>
             </div>
           </div>
         </div>
-        <div className="content-stretch flex h-[668px] items-center pb-[21px] relative shrink-0 w-full" data-node-id="1:448" data-name="722">
-          <div className="content-stretch flex flex-[1_0_0] gap-[32px] h-full items-center min-w-px py-[32px] relative" data-node-id="1:449">
+        <div className="case-outer-row content-stretch flex h-[668px] items-center pb-[21px] relative shrink-0 w-full" data-node-id="1:448" data-name="722">
+          <div className="case-row-inner content-stretch flex flex-[1_0_0] gap-[32px] h-full items-center min-w-px py-[32px] relative" data-node-id="1:449">
             <div className="content-stretch flex items-start overflow-clip pt-[16px] px-[16px] relative rounded-[16px] shrink-0" data-node-id="1:450">
-              <div className="h-[477px] overflow-clip relative shrink-0 w-[551px]" data-node-id="1:451">
-                <div className="absolute contents left-[-169px] top-0" data-node-id="1:452">
-                  <div className="absolute inset-[0_0.04%_43.66%_25.71%]" data-node-id="1:453" data-name="Google Pixel tablet">
-                    <div className="absolute inset-[0.5%_0.33%]" data-node-id="1:454" data-name="Body">
-                      <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgBody} />
-                    </div>
-                    <div className="absolute inset-[0.5%_0.33%]" data-node-id="1:455" data-name="Frame Body">
-                      <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgFrameBody} />
-                    </div>
-                    <div className="absolute inset-[0.75%_0.49%]" data-node-id="1:456" data-name="Bevel">
-                      <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgBevel} />
-                    </div>
-                    <div className="absolute inset-[-30.24%_3.16%_43.49%_5.7%] mask-alpha mask-intersect mask-no-clip mask-no-repeat mask-position-[-5.203px_99.059px] mask-size-[372.868px_233.126px]" data-node-id="1:458" style={{ maskImage: `url("${imgScreen}")` }} data-name="Screen">
-                      <div aria-hidden className="absolute inset-0 pointer-events-none">
-                        <div className="absolute bg-[var(--color-2,black)] inset-0" />
-                        <img alt="" className="absolute left-0 top-[99.059px] h-[152px] w-full max-w-none" src={imgScreen1} />
+              <ScalableArtwork width={551}>
+                <div className="h-[477px] overflow-clip relative shrink-0 w-[551px]" data-node-id="1:451">
+                  <div className="absolute contents left-[-169px] top-0" data-node-id="1:452">
+                    <div className="absolute inset-[0_0.04%_43.66%_25.71%]" data-node-id="1:453" data-name="Google Pixel tablet">
+                      <div className="absolute inset-[0.5%_0.33%]" data-node-id="1:454" data-name="Body">
+                        <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgBody} />
                       </div>
-                      <div className="absolute h-[231.097px] left-[-0.3px] top-[99.86px] w-[369.755px]" data-node-id="1:460" data-name="Checkout resolve alert 1">
-                        <img alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgCheckoutResolveAlert1} />
+                      <div className="absolute inset-[0.5%_0.33%]" data-node-id="1:455" data-name="Frame Body">
+                        <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgFrameBody} />
+                      </div>
+                      <div className="absolute inset-[0.75%_0.49%]" data-node-id="1:456" data-name="Bevel">
+                        <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgBevel} />
+                      </div>
+                      <div className="absolute inset-[-30.24%_3.16%_43.49%_5.7%] mask-alpha mask-intersect mask-no-clip mask-no-repeat mask-position-[-5.203px_99.059px] mask-size-[372.868px_233.126px]" data-node-id="1:458" style={{ maskImage: `url("${imgScreen}")` }} data-name="Screen">
+                        <div aria-hidden className="absolute inset-0 pointer-events-none">
+                          <div className="absolute bg-[var(--color-2,black)] inset-0" />
+                          <img alt="" className="absolute left-0 top-[99.059px] h-[152px] w-full max-w-none" src={imgScreen1} />
+                        </div>
+                        <div className="absolute h-[231.097px] left-[-0.3px] top-[99.86px] w-[369.755px]" data-node-id="1:460" data-name="Checkout resolve alert 1">
+                          <img alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgCheckoutResolveAlert1} />
+                        </div>
                       </div>
                     </div>
-                  </div>
-                  <div className="absolute contents left-[-169px] top-[25.96px]" data-node-id="1:461">
-                    <div className="absolute h-[123.55px] left-[146.45px] top-[143.17px] w-[55.432px]" data-node-id="1:462">
-                      <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgRectangle475} />
-                    </div>
-                    <div className="absolute h-[537.066px] left-[-169px] top-[25.96px] w-[621.272px]" data-node-id="1:463" data-name="Subtract">
-                      <img alt="" className="absolute left-[169px] top-0 h-[451.037px] w-[452.273px] max-w-none" src={imgSubtract} />
+                    <div className="absolute contents left-[-169px] top-[25.96px]" data-node-id="1:461">
+                      <div className="absolute h-[123.55px] left-[146.45px] top-[143.17px] w-[55.432px]" data-node-id="1:462">
+                        <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgRectangle475} />
+                      </div>
+                      <div className="absolute h-[537.066px] left-[-169px] top-[25.96px] w-[621.272px]" data-node-id="1:463" data-name="Subtract">
+                        <img alt="" className="absolute left-[169px] top-0 h-[451.037px] w-[452.273px] max-w-none" src={imgSubtract} />
+                      </div>
                     </div>
                   </div>
                 </div>
-              </div>
+              </ScalableArtwork>
             </div>
-            <div className="[word-break:break-word] content-stretch flex flex-[1_0_0] flex-col gap-[32px] items-start min-w-px relative text-[#161616]" data-node-id="1:466">
-              <p className="font-overpass font-bold leading-[normal] relative shrink-0 text-[36px] w-full" data-node-id="1:467">
+            <div className="case-copy [word-break:break-word] content-stretch flex flex-[1_0_0] flex-col gap-[32px] items-start min-w-px relative text-[#161616]" data-node-id="1:466">
+              <p className="case-heading font-overpass font-bold leading-[normal] relative shrink-0 text-[36px] w-full" data-node-id="1:467">
                 KwikKart Employee Tablet Design Goals
               </p>
               <ul className="block font-overpass font-normal leading-[0] list-disc relative shrink-0 text-[0px] w-full" data-node-id="1:468">
@@ -320,12 +323,12 @@ export default function EmployeeTablet() {
             </div>
           </div>
         </div>
-        <div className="content-stretch flex gap-[32px] items-center justify-center relative shrink-0 w-full" data-node-id="1:469">
-          <div className="h-[340.298px] relative rounded-[16px] shrink-0 w-[685.695px]" data-node-id="1:470" data-name="image 380">
+        <div className="case-row content-stretch flex gap-[32px] items-center justify-center relative shrink-0 w-full" data-node-id="1:469">
+          <div className="fluid-figure h-[340.298px] relative rounded-[16px] shrink-0 w-[685.695px]" style={{ "--figure-ratio": "685.695 / 340.298" }} data-node-id="1:470" data-name="image 380">
             <img alt="" className="figma-layer-with-shadow" src={imgImage380} />
           </div>
-          <div className="content-stretch flex flex-[1_0_0] flex-col gap-[32px] items-start min-w-px relative" data-node-id="1:471">
-            <p className="[word-break:break-word] font-overpass font-normal leading-[normal] relative shrink-0 text-[#161616] text-[36px] w-full" data-node-id="1:472">
+          <div className="case-copy content-stretch flex flex-[1_0_0] flex-col gap-[32px] items-start min-w-px relative" data-node-id="1:471">
+            <p className="case-heading [word-break:break-word] font-overpass font-normal leading-[normal] relative shrink-0 text-[#161616] text-[36px] w-full" data-node-id="1:472">
               How I documented for AI
             </p>
             <li className="ms-[calc(var(--list-marker-font-size,0)*1.5*0)]">
@@ -333,9 +336,9 @@ export default function EmployeeTablet() {
             </li>
           </div>
         </div>
-        <div className="bg-white content-stretch flex gap-[32px] h-[671px] items-center p-[24px] relative rounded-[16px] shrink-0 w-full" data-node-id="1:474">
-          <div className="content-stretch flex flex-col gap-[16px] items-start relative shrink-0" data-node-id="1:475">
-            <p className="[word-break:break-word] font-overpass font-bold leading-[normal] relative shrink-0 text-[#161616] text-[36px] whitespace-nowrap" data-node-id="1:476">
+        <div className="case-row bg-white content-stretch flex gap-[32px] h-[671px] items-center p-[24px] relative rounded-[16px] shrink-0 w-full" data-node-id="1:474">
+          <div className="case-copy content-stretch flex flex-col gap-[16px] items-start relative shrink-0" data-node-id="1:475">
+            <p className="case-heading [word-break:break-word] font-overpass font-bold leading-[normal] relative shrink-0 text-[#161616] text-[36px] whitespace-nowrap" data-node-id="1:476">
               Lo-FI
             </p>
             <div className="content-stretch flex items-center justify-end relative shrink-0" data-node-id="1:477">
@@ -360,17 +363,17 @@ export default function EmployeeTablet() {
             </p>
           </div>
         </div>
-        <div className="bg-white content-stretch flex gap-[32px] h-[729px] items-center p-[24px] relative rounded-[16px] shrink-0 w-full" data-node-id="1:483">
+        <div className="case-row bg-white content-stretch flex gap-[32px] h-[729px] items-center p-[24px] relative rounded-[16px] shrink-0 w-full" data-node-id="1:483">
           <div className="content-stretch flex flex-col gap-[8px] items-center relative shrink-0 w-[511px]" data-node-id="1:484">
-            <div className="relative rounded-[16px] shrink-0 size-[507.117px]" data-node-id="1:485" data-name="image 383">
+            <div className="fluid-figure relative rounded-[16px] shrink-0 size-[507.117px]" style={{ "--figure-ratio": "507.117 / 507.117" }} data-node-id="1:485" data-name="image 383">
               <img alt="" className="figma-layer-with-shadow" src={imgImage383} />
             </div>
             <p className="[word-break:break-word] font-overpass font-bold leading-[normal] min-w-full relative shrink-0 text-[#161616] text-[12px] text-center w-[min-content]" data-node-id="1:486">
               *Resolve Event Example*
             </p>
           </div>
-          <div className="content-stretch flex flex-col gap-[16px] items-end relative shrink-0" data-node-id="1:487">
-            <p className="[word-break:break-word] font-overpass font-bold leading-[normal] relative shrink-0 text-[#161616] text-[36px] whitespace-nowrap" data-node-id="1:488">
+          <div className="case-copy content-stretch flex flex-col gap-[16px] items-end relative shrink-0" data-node-id="1:487">
+            <p className="case-heading [word-break:break-word] font-overpass font-bold leading-[normal] relative shrink-0 text-[#161616] text-[36px] whitespace-nowrap" data-node-id="1:488">
               Mid-Fi
             </p>
             <div className="content-stretch flex items-center justify-end relative shrink-0" data-node-id="1:489">
@@ -387,9 +390,9 @@ export default function EmployeeTablet() {
             </div>
           </div>
         </div>
-        <div className="bg-white content-stretch flex gap-[32px] h-[697px] items-center p-[24px] relative rounded-[16px] shrink-0 w-full" data-node-id="1:492">
-          <div className="content-stretch flex flex-col gap-[16px] items-start relative shrink-0" data-node-id="1:493">
-            <p className="[word-break:break-word] font-overpass font-bold leading-[normal] relative shrink-0 text-[#161616] text-[36px] whitespace-nowrap" data-node-id="1:494">
+        <div className="case-row bg-white content-stretch flex gap-[32px] h-[697px] items-center p-[24px] relative rounded-[16px] shrink-0 w-full" data-node-id="1:492">
+          <div className="case-copy content-stretch flex flex-col gap-[16px] items-start relative shrink-0" data-node-id="1:493">
+            <p className="case-heading [word-break:break-word] font-overpass font-bold leading-[normal] relative shrink-0 text-[#161616] text-[36px] whitespace-nowrap" data-node-id="1:494">
               Hi-fi
             </p>
             <div className="content-stretch flex items-center justify-end relative shrink-0" data-node-id="1:495">
@@ -406,7 +409,7 @@ export default function EmployeeTablet() {
             </div>
           </div>
           <div className="content-stretch flex flex-col gap-[8px] items-center relative shrink-0 w-[511px]" data-node-id="1:498">
-            <div className="h-[298.622px] relative rounded-[16px] shrink-0 w-[487px]" data-node-id="1:499" data-name="image 384">
+            <div className="fluid-figure h-[298.622px] relative rounded-[16px] shrink-0 w-[487px]" style={{ "--figure-ratio": "487 / 298.622" }} data-node-id="1:499" data-name="image 384">
               <img alt="" className="figma-layer-with-shadow" src={imgImage384} />
             </div>
             <p className="[word-break:break-word] font-overpass font-bold leading-[normal] min-w-full relative shrink-0 text-[#161616] text-[12px] text-center w-[min-content]" data-node-id="1:500">
@@ -414,29 +417,29 @@ export default function EmployeeTablet() {
             </p>
           </div>
         </div>
-        <div className="content-stretch flex flex-col gap-[32px] h-[862px] items-center p-[24px] relative rounded-[16px] shrink-0 w-full" data-node-id="1:501">
+        <div className="test-section content-stretch flex flex-col gap-[32px] h-[862px] items-center p-[24px] relative rounded-[16px] shrink-0 w-full" data-node-id="1:501">
           <div className="content-stretch flex flex-col items-start relative shrink-0" data-node-id="1:502">
-            <p className="[word-break:break-word] font-bartle leading-[normal] not-italic relative shrink-0 text-[#1d72cb] text-[36px] w-[1115.383px]" data-node-id="1:503">
+            <p className="case-heading [word-break:break-word] font-bartle leading-[normal] not-italic relative shrink-0 text-[#1d72cb] text-[36px] w-[1115.383px]" data-node-id="1:503">
               Test and Learn
             </p>
           </div>
-          <div className="aspect-[1152/739] content-stretch flex flex-col items-center relative shrink-0 w-full" data-node-id="1:504">
-            <div className="content-stretch flex flex-[1_0_0] flex-col items-center min-h-px overflow-clip relative rounded-[64.416px] w-[1139px]" data-node-id="1:505">
-              <div className="h-[748.04px] relative rounded-[23.969px] shrink-0 w-[1130.078px]" data-node-id="1:506" data-name="website-optimized-02 1">
+          <div className="testing-preview aspect-[1152/739] content-stretch flex flex-col items-center relative shrink-0 w-full" data-node-id="1:504">
+            <div className="testing-frame content-stretch flex flex-[1_0_0] flex-col items-center min-h-px overflow-clip relative rounded-[64.416px] w-[1139px]" data-node-id="1:505">
+              <div className="testing-figure h-[748.04px] relative rounded-[23.969px] shrink-0 w-[1130.078px]" data-node-id="1:506" data-name="website-optimized-02 1">
                 <img alt="" className="absolute left-[-4.461px] top-0 h-[739px] w-[1139px] max-w-none pointer-events-none" src={imgWebsiteOptimized021} />
               </div>
             </div>
           </div>
         </div>
-        <div className="content-stretch flex flex-col gap-[32px] items-center relative shrink-0 w-full" data-node-id="1:507">
+        <div className="result-section content-stretch flex flex-col gap-[32px] items-center relative shrink-0 w-full" data-node-id="1:507">
           <div className="content-stretch flex items-center justify-center relative shrink-0 w-full" data-node-id="1:508">
             <div className="bg-[#1d72cb] content-stretch flex flex-[1_0_0] flex-col items-start min-w-px p-[24px] relative rounded-[16px]" data-node-id="1:509">
-              <p className="[word-break:break-word] font-bartle leading-[normal] not-italic relative shrink-0 text-[#f8f9fc] text-[36px] w-full" data-node-id="1:510">
+              <p className="case-heading [word-break:break-word] font-bartle leading-[normal] not-italic relative shrink-0 text-[#f8f9fc] text-[36px] w-full" data-node-id="1:510">
                 Results
               </p>
             </div>
           </div>
-          <div className="content-stretch flex gap-[40px] items-center relative shrink-0 w-full" data-node-id="1:511">
+          <div className="metric-grid content-stretch flex gap-[40px] items-center relative shrink-0 w-full" data-node-id="1:511">
             <div className="content-stretch flex flex-[1_0_0] flex-col items-start min-w-px p-[10px] relative" data-node-id="1:512">
               <div className="bg-[rgba(29,114,203,0.2)] border border-[#007bff] border-solid content-stretch flex flex-col h-[150px] items-center justify-center p-[24px] relative rounded-[16px] shrink-0 w-full" data-node-id="1:513">
                 <div className="[word-break:break-word] font-overpass font-normal leading-[0] relative shrink-0 text-[#161616] text-[20px] text-center whitespace-nowrap" data-node-id="1:514">
@@ -463,9 +466,9 @@ export default function EmployeeTablet() {
             </div>
           </div>
         </div>
-        <div className="content-stretch flex flex-col gap-[32px] items-center p-[24px] relative shrink-0" data-node-id="1:521">
+        <div className="reflection content-stretch flex flex-col gap-[32px] items-center p-[24px] relative shrink-0" data-node-id="1:521">
           <div className="content-stretch flex flex-col items-start relative shrink-0" data-node-id="1:522">
-            <p className="[word-break:break-word] font-overpass font-bold leading-[normal] relative shrink-0 text-[#161616] text-[36px] whitespace-nowrap" data-node-id="1:523">{`Reflection & Future Opportunities`}</p>
+            <p className="case-heading [word-break:break-word] font-overpass font-bold leading-[normal] relative shrink-0 text-[#161616] text-[36px] whitespace-nowrap" data-node-id="1:523">{`Reflection & Future Opportunities`}</p>
           </div>
           <div className="content-stretch flex items-center justify-center relative shrink-0" data-node-id="1:524">
             <div className="content-stretch flex flex-col items-end p-[24px] relative rounded-[16px] shrink-0 w-[1289.731px]" data-node-id="1:525">

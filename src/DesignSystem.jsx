@@ -1,4 +1,5 @@
 import React from 'react';
+import ScalableArtwork from './ScalableArtwork';
 
 const imgImage361 = `${import.meta.env.BASE_URL}assets/design-system-image361.png`;
 const imgImage366 = `${import.meta.env.BASE_URL}assets/design-system-image366.png`;
@@ -56,9 +57,9 @@ export default function DesignSystem() {
           </div>
         </div>
       </header>
-      <div className="bg-[#1d72cb] content-stretch flex gap-[48px] h-[800px] items-center justify-center pb-[21px] relative shrink-0 w-full" data-node-id="1:170" data-name="49">
+      <div className="case-hero bg-[#1d72cb] content-stretch flex gap-[48px] h-[800px] items-center justify-center pb-[21px] relative shrink-0 w-full" data-node-id="1:170" data-name="49">
         <div className="content-stretch flex flex-[1_0_0] flex-col gap-[10px] items-center justify-center min-w-px relative" data-node-id="1:171">
-          <p className="[word-break:break-word] font-bartle leading-[normal] min-w-full not-italic relative shrink-0 text-[#e8f3f9] text-[56px] text-center w-[min-content]" data-node-id="1:172">
+          <p className="hero-title [word-break:break-word] font-bartle leading-[normal] min-w-full not-italic relative shrink-0 text-[#e8f3f9] text-[56px] text-center w-[min-content]" data-node-id="1:172">
             KwikKart Design System
           </p>
           <a href="#case-study" className="bg-[#f8f9fc] border border-[#1d72cb] border-solid content-stretch flex gap-[16px] h-[40px] items-center px-[24px] py-[8px] relative rounded-[9999999px] shrink-0" data-node-id="1:173" data-name="Button">
@@ -70,13 +71,13 @@ export default function DesignSystem() {
             </div>
           </a>
         </div>
-        <div className="relative shrink-0 size-[720.324px]" data-node-id="1:177" data-name="image 361">
+        <div className="hero-visual fluid-figure relative shrink-0 size-[720.324px]" style={{ "--figure-ratio": "720.324 / 720.324" }} data-node-id="1:177" data-name="image 361">
           <img alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgImage361} />
         </div>
       </div>
-      <main id="case-study" className="bg-white content-stretch flex flex-col gap-[200px] items-center overflow-clip pt-[72px] px-[120px] relative shrink-0 w-full" data-node-id="1:178" data-name="Project section">
-        <div className="content-stretch flex items-center justify-between relative shrink-0 w-[1200px]" data-node-id="1:179">
-          <div className="[word-break:break-word] content-stretch flex flex-col gap-[8px] items-center leading-[normal] relative shrink-0 text-[#161616]" data-node-id="1:180">
+      <main id="case-study" className="case-study bg-white content-stretch flex flex-col gap-[200px] items-center overflow-clip pt-[72px] px-[120px] relative shrink-0 w-full" data-node-id="1:178" data-name="Project section">
+        <div className="case-intro content-stretch flex items-center justify-between relative shrink-0 w-[1200px]" data-node-id="1:179">
+          <div className="case-copy [word-break:break-word] content-stretch flex flex-col gap-[8px] items-center leading-[normal] relative shrink-0 text-[#161616]" data-node-id="1:180">
             <p className="font-overpass font-bold relative shrink-0 text-[32px] whitespace-nowrap" data-node-id="1:181">
               My Role
             </p>
@@ -84,7 +85,7 @@ export default function DesignSystem() {
               I Designed intuitive UX/UI experiences for web, mobile, and hardware interfaces using user-centered design principles, creating wireframes, components, prototypes, and high-fidelity designs within Figma.
             </p>
           </div>
-          <div className="content-stretch flex flex-col gap-[16px] items-end relative shrink-0" data-node-id="1:183">
+          <div className="case-meta content-stretch flex flex-col gap-[16px] items-end relative shrink-0" data-node-id="1:183">
             <div className="content-stretch flex flex-col items-start relative shrink-0 w-[109px]" data-node-id="1:184">
               <div className="content-stretch flex items-center justify-end py-[10px] relative shrink-0 w-full" data-node-id="1:185">
                 <div className="bg-[rgba(0,123,255,0.2)] border border-[#007bff] border-solid content-stretch flex gap-[10px] items-center pr-[4px] relative rounded-[4px] shrink-0" data-node-id="1:186">
@@ -137,13 +138,13 @@ export default function DesignSystem() {
             </div>
           </div>
         </div>
-        <div className="content-stretch flex gap-[48px] items-center justify-center relative shrink-0 w-[1200px]" data-node-id="1:205">
+        <div className="case-row content-stretch flex gap-[48px] items-center justify-center relative shrink-0 w-[1200px]" data-node-id="1:205">
           <div className="flex flex-[1_0_0] flex-row items-center self-stretch" data-node-id="1:206">
             <div className="[word-break:break-word] bg-[#1d72cb] content-stretch flex flex-[1_0_0] flex-col gap-[27px] h-full items-center leading-[normal] min-w-px p-[24px] relative rounded-[8px]">
-              <p className="font-bartle not-italic relative shrink-0 text-[#f8f9fc] text-[36px] w-full" data-node-id="1:207">
+              <p className="case-heading font-bartle not-italic relative shrink-0 text-[#f8f9fc] text-[36px] w-full" data-node-id="1:207">
                 Problem
               </p>
-              <p className="font-overpass font-bold relative shrink-0 text-[24px] text-white w-full" data-node-id="1:208">
+              <p className="case-body-large font-overpass font-bold relative shrink-0 text-[24px] text-white w-full" data-node-id="1:208">
                 Designing for Scalability and AI Integration.
               </p>
               <p className="font-overpass font-normal relative shrink-0 text-[16px] text-white w-full" data-node-id="1:209">
@@ -152,7 +153,7 @@ export default function DesignSystem() {
             </div>
           </div>
           <div className="[word-break:break-word] border border-[#007bff] border-solid content-stretch flex flex-[1_0_0] flex-col gap-[27px] items-start min-w-px p-[24px] relative rounded-[8px] text-[#161616]" data-node-id="1:210">
-            <p className="font-bartle leading-[normal] not-italic relative shrink-0 text-[36px] w-full" data-node-id="1:211">
+            <p className="case-heading font-bartle leading-[normal] not-italic relative shrink-0 text-[36px] w-full" data-node-id="1:211">
               Impact
             </p>
             <ul className="block font-overpass font-normal leading-[0] relative shrink-0 text-[16px] w-full" data-node-id="1:212">
@@ -172,9 +173,9 @@ export default function DesignSystem() {
             </ul>
           </div>
         </div>
-        <div className="content-stretch flex gap-[32px] items-start relative shrink-0 w-full" data-node-id="1:215">
-          <div className="[word-break:break-word] content-stretch flex flex-[1_0_0] flex-col gap-[32px] items-start justify-center min-w-px relative self-stretch text-[#161616]" data-node-id="1:216">
-            <p className="font-overpass font-bold leading-[normal] relative shrink-0 text-[36px] w-full" data-node-id="1:217">
+        <div className="case-row content-stretch flex gap-[32px] items-start relative shrink-0 w-full" data-node-id="1:215">
+          <div className="case-copy [word-break:break-word] content-stretch flex flex-[1_0_0] flex-col gap-[32px] items-start justify-center min-w-px relative self-stretch text-[#161616]" data-node-id="1:216">
+            <p className="case-heading font-overpass font-bold leading-[normal] relative shrink-0 text-[36px] w-full" data-node-id="1:217">
               Exploration / Audit Process
             </p>
             <div className="font-overpass font-normal leading-[0] relative shrink-0 text-[0px] w-full" data-node-id="1:218">
@@ -204,19 +205,19 @@ export default function DesignSystem() {
             </div>
           </div>
           <div className="content-stretch flex flex-[1_0_0] flex-col gap-[8px] items-center min-w-px overflow-clip relative rounded-[14.858px]" data-node-id="1:219">
-            <div className="h-[235.837px] relative rounded-[16px] shrink-0 w-[424px]" data-node-id="1:220" data-name="image 366">
+            <div className="fluid-figure h-[235.837px] relative rounded-[16px] shrink-0 w-[424px]" style={{ "--figure-ratio": "424 / 235.837" }} data-node-id="1:220" data-name="image 366">
               <img alt="" className="figma-layer-with-shadow" src={imgImage366} style={{ top: 0, height: "calc(100% + 16px)" }} />
             </div>
-            <div className="h-[271.598px] relative rounded-[16px] shrink-0 w-[424px]" data-node-id="1:221" data-name="image 369">
+            <div className="fluid-figure h-[271.598px] relative rounded-[16px] shrink-0 w-[424px]" style={{ "--figure-ratio": "424 / 271.598" }} data-node-id="1:221" data-name="image 369">
               <img alt="" className="figma-layer-with-shadow" src={imgImage369} style={{ height: "calc(100% + 8px)" }} />
             </div>
           </div>
         </div>
-        <div className="content-stretch flex items-center pb-[21px] relative shrink-0 w-full" data-node-id="1:222" data-name="720">
+        <div className="case-outer-row content-stretch flex items-center pb-[21px] relative shrink-0 w-full" data-node-id="1:222" data-name="720">
           <div className="flex flex-[1_0_0] flex-row items-center self-stretch" data-node-id="1:223">
-            <div className="content-stretch flex flex-[1_0_0] gap-[32px] h-full items-center min-w-px py-[32px] relative">
-              <div className="[word-break:break-word] content-stretch flex flex-[1_0_0] flex-col gap-[32px] items-start min-w-px relative text-[#161616]" data-node-id="1:224">
-                <p className="font-overpass font-bold leading-[normal] relative shrink-0 text-[36px] w-full" data-node-id="1:225">
+            <div className="case-row-inner content-stretch flex flex-[1_0_0] gap-[32px] h-full items-center min-w-px py-[32px] relative">
+              <div className="case-copy [word-break:break-word] content-stretch flex flex-[1_0_0] flex-col gap-[32px] items-start min-w-px relative text-[#161616]" data-node-id="1:224">
+                <p className="case-heading font-overpass font-bold leading-[normal] relative shrink-0 text-[36px] w-full" data-node-id="1:225">
                   Discoverability / Exploration
                 </p>
                 <div className="font-overpass font-normal leading-[0] relative shrink-0 text-[0px] w-full" data-node-id="1:226">
@@ -245,37 +246,39 @@ export default function DesignSystem() {
                   </ul>
                 </div>
               </div>
-              <div className="content-stretch flex h-[552px] items-center justify-center overflow-clip px-[64px] py-[36px] relative rounded-[14.858px] shrink-0 w-[595px]" data-node-id="1:227">
-                <div className="h-[539.931px] relative shrink-0 w-[483.555px]" data-node-id="1:228" data-name="image 365">
+              <div className="case-media-panel content-stretch flex h-[552px] items-center justify-center overflow-clip px-[64px] py-[36px] relative rounded-[14.858px] shrink-0 w-[595px]" data-node-id="1:227">
+                <div className="fluid-figure h-[539.931px] relative shrink-0 w-[483.555px]" style={{ "--figure-ratio": "483.555 / 539.931" }} data-node-id="1:228" data-name="image 365">
                   <img alt="" className="absolute inset-0 size-full pointer-events-none" src={imgImage365} />
                 </div>
               </div>
             </div>
           </div>
         </div>
-        <div className="content-stretch flex gap-[32px] items-center justify-end relative shrink-0 w-full" data-node-id="1:229">
-          <div className="h-[636.275px] relative rounded-[16px] shrink-0 w-[517.753px]" data-node-id="1:230">
-            <div className="absolute content-stretch flex flex-col items-center left-[0.13px] overflow-clip p-[16.635px] rounded-[7.724px] top-0" data-node-id="1:231">
-              <div className="h-[281.035px] relative rounded-[16px] shrink-0 w-[346.286px]" data-node-id="1:232" data-name="image 370">
-                <img alt="" className="figma-layer-with-shadow" src={imgImage370} />
+        <div className="case-row content-stretch flex gap-[32px] items-center justify-end relative shrink-0 w-full" data-node-id="1:229">
+          <ScalableArtwork width={517.753}>
+            <div className="h-[636.275px] relative rounded-[16px] shrink-0 w-[517.753px]" data-node-id="1:230">
+              <div className="absolute content-stretch flex flex-col items-center left-[0.13px] overflow-clip p-[16.635px] rounded-[7.724px] top-0" data-node-id="1:231">
+                <div className="h-[281.035px] relative rounded-[16px] shrink-0 w-[346.286px]" data-node-id="1:232" data-name="image 370">
+                  <img alt="" className="figma-layer-with-shadow" src={imgImage370} />
+                </div>
+              </div>
+              <div className="absolute content-stretch flex flex-col items-center left-[0.13px] overflow-clip p-[25.959px] rounded-[12.053px] top-[331.88px]" data-node-id="1:233">
+                <div className="h-[252.531px] relative rounded-[16px] shrink-0 w-[327.637px]" data-node-id="1:234" data-name="image 373">
+                  <img alt="" className="figma-layer-with-shadow" src={imgImage373} />
+                </div>
+              </div>
+              <div className="absolute content-stretch flex flex-col gap-[7.688px] items-center left-[388.43px] overflow-clip p-[24.601px] rounded-[11.423px] top-[1.25px]" data-node-id="1:235">
+                <div className="h-[250.565px] relative rounded-[8px] shrink-0 w-[81.579px]" data-node-id="1:236" data-name="image 372">
+                  <img alt="" className="figma-layer-with-shadow" src={imgImage372} />
+                </div>
+                <div className="h-[327.627px] relative rounded-[8px] shrink-0 w-[81.579px]" data-node-id="1:237" data-name="image 371">
+                  <img alt="" className="figma-layer-with-shadow" src={imgImage371} />
+                </div>
               </div>
             </div>
-            <div className="absolute content-stretch flex flex-col items-center left-[0.13px] overflow-clip p-[25.959px] rounded-[12.053px] top-[331.88px]" data-node-id="1:233">
-              <div className="h-[252.531px] relative rounded-[16px] shrink-0 w-[327.637px]" data-node-id="1:234" data-name="image 373">
-                <img alt="" className="figma-layer-with-shadow" src={imgImage373} />
-              </div>
-            </div>
-            <div className="absolute content-stretch flex flex-col gap-[7.688px] items-center left-[388.43px] overflow-clip p-[24.601px] rounded-[11.423px] top-[1.25px]" data-node-id="1:235">
-              <div className="h-[250.565px] relative rounded-[8px] shrink-0 w-[81.579px]" data-node-id="1:236" data-name="image 372">
-                <img alt="" className="figma-layer-with-shadow" src={imgImage372} />
-              </div>
-              <div className="h-[327.627px] relative rounded-[8px] shrink-0 w-[81.579px]" data-node-id="1:237" data-name="image 371">
-                <img alt="" className="figma-layer-with-shadow" src={imgImage371} />
-              </div>
-            </div>
-          </div>
-          <div className="[word-break:break-word] content-stretch flex flex-[1_0_0] flex-col gap-[32px] items-start min-w-px relative text-[#161616]" data-node-id="1:238">
-            <p className="font-overpass font-bold leading-[normal] relative shrink-0 text-[36px] w-full" data-node-id="1:239">{`Setting Up Variables and Syntax Structures `}</p>
+          </ScalableArtwork>
+          <div className="case-copy [word-break:break-word] content-stretch flex flex-[1_0_0] flex-col gap-[32px] items-start min-w-px relative text-[#161616]" data-node-id="1:238">
+            <p className="case-heading font-overpass font-bold leading-[normal] relative shrink-0 text-[36px] w-full" data-node-id="1:239">{`Setting Up Variables and Syntax Structures `}</p>
             <div className="font-overpass font-normal leading-[0] relative shrink-0 text-[0px] w-full" data-node-id="1:240">
               <li className="mb-0 ms-[calc(var(--list-marker-font-size,0)*1.5*0)]">
                 <span className="leading-[normal] text-[16px]">The initial exploration and audit identified essential components, user workflows, and data visualization requirements, establishing the foundation for a scalable SaaS design system.</span>
@@ -306,64 +309,66 @@ export default function DesignSystem() {
             </div>
           </div>
         </div>
-        <div className="content-stretch flex items-center justify-between relative shrink-0 w-full" data-node-id="1:241">
+        <div className="case-row content-stretch flex items-center justify-between relative shrink-0 w-full" data-node-id="1:241">
           <div className="content-stretch flex flex-col gap-[32px] items-start relative shrink-0" data-node-id="1:242">
-            <div className="content-stretch flex flex-col gap-[32px] items-start relative shrink-0 w-[456px]" data-node-id="1:243">
-              <p className="[word-break:break-word] font-overpass font-bold leading-[normal] relative shrink-0 text-[#161616] text-[36px] w-full" data-node-id="1:244">
+            <div className="case-copy content-stretch flex flex-col gap-[32px] items-start relative shrink-0 w-[456px]" data-node-id="1:243">
+              <p className="case-heading [word-break:break-word] font-overpass font-bold leading-[normal] relative shrink-0 text-[#161616] text-[36px] w-full" data-node-id="1:244">
                 Foundation
               </p>
               <li className="ms-[calc(var(--list-marker-font-size,0)*1.5*0)]">
                 <span className="leading-[normal] text-[16px]">Assisted in structuring the 3 Tier architecture for front end syntax and design</span>
               </li>
             </div>
-            <div className="flex items-center justify-center relative shrink-0" data-node-id="1:246">
-              <div className="flex-none rotate-180">
-                <div className="h-[445px] relative w-[572px]">
-                  <div className="absolute left-[0.07px] size-[571.961px] top-[0.16px]" data-node-id="1:247">
-                    <div className="absolute inset-[2.45%_8.39%_24.65%_8.39%]">
-                      <img alt="" className="block max-w-none size-full rotate-180" src={imgPolygon3} />
+            <ScalableArtwork width={572}>
+              <div className="flex items-center justify-center relative shrink-0" data-node-id="1:246">
+                <div className="flex-none rotate-180">
+                  <div className="h-[445px] relative w-[572px]">
+                    <div className="absolute left-[0.07px] size-[571.961px] top-[0.16px]" data-node-id="1:247">
+                      <div className="absolute inset-[2.45%_8.39%_24.65%_8.39%]">
+                        <img alt="" className="block max-w-none size-full rotate-180" src={imgPolygon3} />
+                      </div>
                     </div>
-                  </div>
-                  <div className="absolute h-[177.362px] left-[184.16px] top-0 w-[203.676px]" data-node-id="1:248">
-                    <div className="absolute inset-[9.1%_0_0_0]">
-                      <img alt="" className="block max-w-none size-full rotate-180" src={imgPolygon4} />
+                    <div className="absolute h-[177.362px] left-[184.16px] top-0 w-[203.676px]" data-node-id="1:248">
+                      <div className="absolute inset-[9.1%_0_0_0]">
+                        <img alt="" className="block max-w-none size-full rotate-180" src={imgPolygon4} />
+                      </div>
                     </div>
-                  </div>
-                  <div className="absolute h-[145.302px] left-[38.33px] top-[283.36px] w-[495.333px]" data-node-id="1:249">
-                    <div className="absolute inset-[0_2.34%_0_2.35%]">
-                      <img alt="" className="block max-w-none size-full rotate-180" src={imgPolygon5} />
+                    <div className="absolute h-[145.302px] left-[38.33px] top-[283.36px] w-[495.333px]" data-node-id="1:249">
+                      <div className="absolute inset-[0_2.34%_0_2.35%]">
+                        <img alt="" className="block max-w-none size-full rotate-180" src={imgPolygon5} />
+                      </div>
                     </div>
-                  </div>
-                  <div className="absolute flex items-center justify-center left-[222px] top-[341.51px]" data-node-id="1:250">
-                    <div className="flex-none rotate-180">
-                      <p className="[word-break:break-word] font-overpass font-bold leading-[normal] relative text-[#1d72cb] text-[22.971px] whitespace-nowrap">Primitive</p>
+                    <div className="absolute flex items-center justify-center left-[222px] top-[341.51px]" data-node-id="1:250">
+                      <div className="flex-none rotate-180">
+                        <p className="[word-break:break-word] font-overpass font-bold leading-[normal] relative text-[#1d72cb] text-[22.971px] whitespace-nowrap">Primitive</p>
+                      </div>
                     </div>
-                  </div>
-                  <div className="absolute flex items-center justify-center left-[229px] top-[218.7px]" data-node-id="1:251">
-                    <div className="flex-none rotate-180">
-                      <p className="[word-break:break-word] font-overpass font-bold leading-[normal] relative text-[#1d72cb] text-[22.971px] whitespace-nowrap">Semantic</p>
+                    <div className="absolute flex items-center justify-center left-[229px] top-[218.7px]" data-node-id="1:251">
+                      <div className="flex-none rotate-180">
+                        <p className="[word-break:break-word] font-overpass font-bold leading-[normal] relative text-[#1d72cb] text-[22.971px] whitespace-nowrap">Semantic</p>
+                      </div>
                     </div>
-                  </div>
-                  <div className="absolute flex items-center justify-center left-[calc(50%-64px)] top-[132.51px]" data-node-id="1:252">
-                    <div className="flex-none rotate-180">
-                      <p className="[word-break:break-word] font-overpass font-bold leading-[normal] relative text-[#1d72cb] text-[22.971px] whitespace-nowrap">Component</p>
+                    <div className="absolute flex items-center justify-center left-[calc(50%-64px)] top-[132.51px]" data-node-id="1:252">
+                      <div className="flex-none rotate-180">
+                        <p className="[word-break:break-word] font-overpass font-bold leading-[normal] relative text-[#1d72cb] text-[22.971px] whitespace-nowrap">Component</p>
+                      </div>
                     </div>
-                  </div>
-                  <div className="absolute flex h-[439.493px] items-center justify-center left-[-70.58px] top-[116.75px] w-[247.233px]" data-node-id="1:253">
-                    <div className="flex-none rotate-180">
-                      <div className="h-[439.493px] relative w-[247.233px]">
-                        <div className="absolute inset-[-1.21%_-2.16%]">
-                          <img alt="" className="block max-w-none size-full" src={imgVector298} />
+                    <div className="diagram-connectors absolute flex h-[439.493px] items-center justify-center left-[-70.58px] top-[116.75px] w-[247.233px]" data-node-id="1:253">
+                      <div className="flex-none rotate-180">
+                        <div className="h-[439.493px] relative w-[247.233px]">
+                          <div className="absolute inset-[-1.21%_-2.16%]">
+                            <img alt="" className="block max-w-none size-full" src={imgVector298} />
+                          </div>
                         </div>
                       </div>
                     </div>
                   </div>
                 </div>
               </div>
-            </div>
+            </ScalableArtwork>
           </div>
           <div className="content-stretch flex flex-col gap-[26.082px] items-start relative shrink-0 w-[542.48px]" data-node-id="1:254">
-            <div className="h-[65.282px] relative rounded-[16px] shrink-0 w-[381.296px]" data-node-id="1:255" data-name="image 335">
+            <div className="fluid-figure h-[65.282px] relative rounded-[16px] shrink-0 w-[381.296px]" style={{ "--figure-ratio": "381.296 / 65.282" }} data-node-id="1:255" data-name="image 335">
               <img alt="" className="figma-layer-with-shadow" src={imgImage335} />
             </div>
             <div className="aspect-[564/52] relative rounded-[16px] shrink-0 w-full" data-node-id="1:256" data-name="image 334">
@@ -374,77 +379,79 @@ export default function DesignSystem() {
             </div>
           </div>
         </div>
-        <div className="content-stretch flex gap-[32px] items-center justify-end relative shrink-0 w-full" data-node-id="1:258">
-          <div className="h-[337.865px] overflow-clip relative shrink-0 w-[410.363px]" data-node-id="1:259">
-            <div className="absolute bg-[rgba(71,150,233,0.11)] border-[#007bff] border-[1.368px] border-solid content-stretch flex flex-col items-start left-[235.96px] px-[16.415px] py-[6.839px] rounded-[34.197px] top-[91.65px] w-[136.788px]" data-node-id="1:260">
-              <div className="[word-break:break-word] font-overpass font-bold leading-[0] relative shrink-0 text-[#007bff] text-[10.943px] text-center w-full" data-node-id="1:261">
-                <p className="leading-[normal] mb-0">Interaction</p>
-                <p className="leading-[normal]">(pressed-)</p>
+        <div className="case-row content-stretch flex gap-[32px] items-center justify-end relative shrink-0 w-full" data-node-id="1:258">
+          <ScalableArtwork width={410.363}>
+            <div className="h-[337.865px] overflow-clip relative shrink-0 w-[410.363px]" data-node-id="1:259">
+              <div className="absolute bg-[rgba(71,150,233,0.11)] border-[#007bff] border-[1.368px] border-solid content-stretch flex flex-col items-start left-[235.96px] px-[16.415px] py-[6.839px] rounded-[34.197px] top-[91.65px] w-[136.788px]" data-node-id="1:260">
+                <div className="[word-break:break-word] font-overpass font-bold leading-[0] relative shrink-0 text-[#007bff] text-[10.943px] text-center w-full" data-node-id="1:261">
+                  <p className="leading-[normal] mb-0">Interaction</p>
+                  <p className="leading-[normal]">(pressed-)</p>
+                </div>
               </div>
-            </div>
-            <div className="-translate-x-1/2 absolute bg-[rgba(71,150,233,0.11)] border-[#007bff] border-[1.368px] border-solid content-stretch flex flex-col items-start left-[calc(50%-4.49px)] px-[16.415px] py-[6.839px] rounded-[34.197px] top-[170.15px] w-[136.788px]" data-node-id="1:262">
-              <div className="[word-break:break-word] font-overpass font-bold leading-[0] relative shrink-0 text-[#007bff] text-[10.943px] text-center w-full" data-node-id="1:263">
-                <p className="leading-[normal] mb-0">Hierarchy</p>
-                <p className="leading-[normal]">(01)</p>
+              <div className="-translate-x-1/2 absolute bg-[rgba(71,150,233,0.11)] border-[#007bff] border-[1.368px] border-solid content-stretch flex flex-col items-start left-[calc(50%-4.49px)] px-[16.415px] py-[6.839px] rounded-[34.197px] top-[170.15px] w-[136.788px]" data-node-id="1:262">
+                <div className="[word-break:break-word] font-overpass font-bold leading-[0] relative shrink-0 text-[#007bff] text-[10.943px] text-center w-full" data-node-id="1:263">
+                  <p className="leading-[normal] mb-0">Hierarchy</p>
+                  <p className="leading-[normal]">(01)</p>
+                </div>
               </div>
-            </div>
-            <div className="-translate-x-1/2 absolute bg-[rgba(71,150,233,0.11)] border-[#007bff] border-[1.368px] border-solid content-stretch flex flex-col items-start left-[calc(50%-4.49px)] px-[16.415px] py-[6.839px] rounded-[34.197px] top-[290.92px]" data-node-id="1:264">
-              <p className="[word-break:break-word] font-overpass font-bold leading-[normal] relative shrink-0 text-[#007bff] text-[10.943px] text-center w-full" data-node-id="1:265">
-                layer-hover-pressed-01
-              </p>
-            </div>
-            <div className="-translate-x-1/2 absolute bg-[rgba(71,150,233,0.11)] border-[#007bff] border-[1.368px] border-solid content-stretch flex flex-col items-center left-[calc(50%-4.49px)] px-[16.415px] py-[6.839px] rounded-[34.197px] top-[16.65px] w-[136.788px]" data-node-id="1:266">
-              <div className="[word-break:break-word] font-overpass font-bold leading-[0] relative shrink-0 text-[#007bff] text-[10.943px] text-center w-full" data-node-id="1:267">
-                <p className="leading-[normal] mb-0">Category</p>
-                <p className="leading-[normal]">(layer-)</p>
+              <div className="-translate-x-1/2 absolute bg-[rgba(71,150,233,0.11)] border-[#007bff] border-[1.368px] border-solid content-stretch flex flex-col items-start left-[calc(50%-4.49px)] px-[16.415px] py-[6.839px] rounded-[34.197px] top-[290.92px]" data-node-id="1:264">
+                <p className="[word-break:break-word] font-overpass font-bold leading-[normal] relative shrink-0 text-[#007bff] text-[10.943px] text-center w-full" data-node-id="1:265">
+                  layer-hover-pressed-01
+                </p>
               </div>
-            </div>
-            <div className="absolute bg-[rgba(71,150,233,0.11)] border-[#007bff] border-[1.368px] border-solid content-stretch flex flex-col items-start left-[43.09px] px-[16.415px] py-[6.839px] rounded-[34.197px] top-[91.65px] w-[136.788px]" data-node-id="1:268">
-              <div className="[word-break:break-word] font-overpass font-bold leading-[0] relative shrink-0 text-[#007bff] text-[10.943px] text-center w-full" data-node-id="1:269">
-                <p className="leading-[normal] mb-0">State</p>
-                <p className="leading-[normal]">(hover-)</p>
+              <div className="-translate-x-1/2 absolute bg-[rgba(71,150,233,0.11)] border-[#007bff] border-[1.368px] border-solid content-stretch flex flex-col items-center left-[calc(50%-4.49px)] px-[16.415px] py-[6.839px] rounded-[34.197px] top-[16.65px] w-[136.788px]" data-node-id="1:266">
+                <div className="[word-break:break-word] font-overpass font-bold leading-[0] relative shrink-0 text-[#007bff] text-[10.943px] text-center w-full" data-node-id="1:267">
+                  <p className="leading-[normal] mb-0">Category</p>
+                  <p className="leading-[normal]">(layer-)</p>
+                </div>
               </div>
-            </div>
-            <div className="absolute h-[24.319px] left-[113.92px] top-[60.43px] w-[86.769px]" data-node-id="1:270">
-              <div className="absolute inset-[-1.41%_-0.39%_-7.5%_-2.1%]">
-                <img alt="" className="block max-w-none size-full" src={imgVector293} />
+              <div className="absolute bg-[rgba(71,150,233,0.11)] border-[#007bff] border-[1.368px] border-solid content-stretch flex flex-col items-start left-[43.09px] px-[16.415px] py-[6.839px] rounded-[34.197px] top-[91.65px] w-[136.788px]" data-node-id="1:268">
+                <div className="[word-break:break-word] font-overpass font-bold leading-[0] relative shrink-0 text-[#007bff] text-[10.943px] text-center w-full" data-node-id="1:269">
+                  <p className="leading-[normal] mb-0">State</p>
+                  <p className="leading-[normal]">(hover-)</p>
+                </div>
               </div>
-            </div>
-            <div className="absolute flex h-[24.319px] items-center justify-center left-[113.92px] top-[145.83px] w-[86.769px]" data-node-id="1:271">
-              <div className="-scale-y-100 flex-none">
-                <div className="h-[24.319px] relative w-[86.769px]">
-                  <div className="absolute inset-[-1.41%_-0.39%_-7.5%_-2.1%]">
-                    <img alt="" className="block max-w-none size-full" src={imgVector293} />
+              <div className="absolute h-[24.319px] left-[113.92px] top-[60.43px] w-[86.769px]" data-node-id="1:270">
+                <div className="absolute inset-[-1.41%_-0.39%_-7.5%_-2.1%]">
+                  <img alt="" className="block max-w-none size-full" src={imgVector293} />
+                </div>
+              </div>
+              <div className="absolute flex h-[24.319px] items-center justify-center left-[113.92px] top-[145.83px] w-[86.769px]" data-node-id="1:271">
+                <div className="-scale-y-100 flex-none">
+                  <div className="h-[24.319px] relative w-[86.769px]">
+                    <div className="absolute inset-[-1.41%_-0.39%_-7.5%_-2.1%]">
+                      <img alt="" className="block max-w-none size-full" src={imgVector293} />
+                    </div>
                   </div>
                 </div>
               </div>
-            </div>
-            <div className="absolute flex h-[24.319px] items-center justify-center left-[200.69px] top-[60.43px] w-[86.769px]" data-node-id="1:272">
-              <div className="-scale-y-100 flex-none rotate-180">
-                <div className="h-[24.319px] relative w-[86.769px]">
-                  <div className="absolute inset-[-1.41%_-0.39%_-7.5%_-2.1%]">
-                    <img alt="" className="block max-w-none size-full -scale-x-100" src={imgVector294} />
+              <div className="absolute flex h-[24.319px] items-center justify-center left-[200.69px] top-[60.43px] w-[86.769px]" data-node-id="1:272">
+                <div className="-scale-y-100 flex-none rotate-180">
+                  <div className="h-[24.319px] relative w-[86.769px]">
+                    <div className="absolute inset-[-1.41%_-0.39%_-7.5%_-2.1%]">
+                      <img alt="" className="block max-w-none size-full -scale-x-100" src={imgVector294} />
+                    </div>
                   </div>
                 </div>
               </div>
-            </div>
-            <div className="absolute flex h-[24.319px] items-center justify-center left-[200.69px] top-[145.83px] w-[86.769px]" data-node-id="1:273">
-              <div className="flex-none rotate-180">
-                <div className="h-[24.319px] relative w-[86.769px]">
-                  <div className="absolute inset-[-1.41%_-0.39%_-7.5%_-2.1%]">
-                    <img alt="" className="block max-w-none size-full -scale-x-100" src={imgVector294} />
+              <div className="absolute flex h-[24.319px] items-center justify-center left-[200.69px] top-[145.83px] w-[86.769px]" data-node-id="1:273">
+                <div className="flex-none rotate-180">
+                  <div className="h-[24.319px] relative w-[86.769px]">
+                    <div className="absolute inset-[-1.41%_-0.39%_-7.5%_-2.1%]">
+                      <img alt="" className="block max-w-none size-full -scale-x-100" src={imgVector294} />
+                    </div>
                   </div>
                 </div>
               </div>
-            </div>
-            <div className="absolute h-[57.558px] left-[200.69px] top-[222.95px] w-0" data-node-id="1:274">
-              <div className="absolute inset-[-0.59%_-1.82px_-3.17%_-1.82px]">
-                <img alt="" className="block max-w-none size-full" src={imgVector297} />
+              <div className="absolute h-[57.558px] left-[200.69px] top-[222.95px] w-0" data-node-id="1:274">
+                <div className="absolute inset-[-0.59%_-1.82px_-3.17%_-1.82px]">
+                  <img alt="" className="block max-w-none size-full" src={imgVector297} />
+                </div>
               </div>
             </div>
-          </div>
-          <div className="content-stretch flex flex-[1_0_0] flex-col gap-[32px] items-start min-w-px relative" data-node-id="1:275">
-            <p className="[word-break:break-word] font-overpass font-bold leading-[normal] relative shrink-0 text-[#161616] text-[36px] w-full" data-node-id="1:276">
+          </ScalableArtwork>
+          <div className="case-copy content-stretch flex flex-[1_0_0] flex-col gap-[32px] items-start min-w-px relative" data-node-id="1:275">
+            <p className="case-heading [word-break:break-word] font-overpass font-bold leading-[normal] relative shrink-0 text-[#161616] text-[36px] w-full" data-node-id="1:276">
               Syntax Structure
             </p>
             <li className="ms-[calc(var(--list-marker-font-size,0)*1.5*0)]">
@@ -455,11 +462,11 @@ export default function DesignSystem() {
         <div className="content-stretch flex items-center justify-center pb-[21px] relative rounded-[16px] shrink-0 w-full" data-node-id="1:278" data-name="721">
           <div className="content-stretch flex flex-col gap-[32px] items-center p-[24px] relative shrink-0 w-[1200px]" data-node-id="1:279">
             <div className="content-stretch flex flex-col items-start relative shrink-0" data-node-id="1:280">
-              <p className="[word-break:break-word] font-overpass font-bold leading-[normal] relative shrink-0 text-[#20354b] text-[36px] whitespace-nowrap" data-node-id="1:281">
+              <p className="case-heading [word-break:break-word] font-overpass font-bold leading-[normal] relative shrink-0 text-[#20354b] text-[36px] whitespace-nowrap" data-node-id="1:281">
                 Three Tier Design.
               </p>
             </div>
-            <div className="content-stretch flex gap-[32px] items-start justify-center relative shrink-0 w-full" data-node-id="1:282">
+            <div className="metric-grid content-stretch flex gap-[32px] items-start justify-center relative shrink-0 w-full" data-node-id="1:282">
               <div className="bg-[rgba(0,123,255,0.2)] border border-[#007bff] border-solid content-stretch flex flex-[1_0_0] flex-col gap-[10px] items-center justify-center min-w-px p-[16px] relative rounded-[16px] self-stretch shadow-[0px_4px_12px_0px_rgba(0,0,0,0.25)]" data-node-id="1:283">
                 <div className="relative shrink-0 size-[32px]" data-node-id="1:284" data-name="eye">
                   <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgEye} />
@@ -513,10 +520,10 @@ export default function DesignSystem() {
             </div>
           </div>
         </div>
-        <div className="content-stretch flex gap-[32px] items-center relative shrink-0 w-full" data-node-id="1:292">
+        <div className="case-row content-stretch flex gap-[32px] items-center relative shrink-0 w-full" data-node-id="1:292">
           <div className="content-stretch flex flex-[1_0_0] flex-col items-center min-w-px relative" data-node-id="1:293">
-            <div className="[word-break:break-word] content-stretch flex flex-col font-overpass font-normal gap-[32px] items-start relative shrink-0 text-[#161616] w-full" data-node-id="1:294">
-              <p className="leading-[normal] relative shrink-0 text-[36px] w-full" data-node-id="1:295">
+            <div className="case-copy [word-break:break-word] content-stretch flex flex-col font-overpass font-normal gap-[32px] items-start relative shrink-0 text-[#161616] w-full" data-node-id="1:294">
+              <p className="case-heading leading-[normal] relative shrink-0 text-[36px] w-full" data-node-id="1:295">
                 Functionality and understanding states variants
               </p>
               <div className="leading-[0] relative shrink-0 text-[0px] w-full" data-node-id="1:296">
@@ -533,18 +540,18 @@ export default function DesignSystem() {
               </div>
             </div>
           </div>
-          <div className="bg-white content-stretch flex flex-[1_0_0] flex-col items-center justify-center min-w-px overflow-clip px-[64px] py-[36px] relative rounded-[14.858px]" data-node-id="1:297">
-            <div className="h-[313.938px] relative rounded-[16px] shrink-0 w-[648px]" data-node-id="1:298" data-name="image 374">
+          <div className="case-media-panel bg-white content-stretch flex flex-[1_0_0] flex-col items-center justify-center min-w-px overflow-clip px-[64px] py-[36px] relative rounded-[14.858px]" data-node-id="1:297">
+            <div className="fluid-figure h-[313.938px] relative rounded-[16px] shrink-0 w-[648px]" style={{ "--figure-ratio": "648 / 313.938" }} data-node-id="1:298" data-name="image 374">
               <img alt="" className="figma-layer-with-shadow" src={imgImage374} style={{ left: 0, width: "100%" }} />
             </div>
           </div>
         </div>
-        <div className="content-stretch flex gap-[32px] items-center justify-center relative shrink-0 w-full" data-node-id="1:299">
-          <div className="h-[340.298px] relative rounded-[16px] shrink-0 w-[685.695px]" data-node-id="1:300" data-name="image 380">
+        <div className="case-row content-stretch flex gap-[32px] items-center justify-center relative shrink-0 w-full" data-node-id="1:299">
+          <div className="fluid-figure h-[340.298px] relative rounded-[16px] shrink-0 w-[685.695px]" style={{ "--figure-ratio": "685.695 / 340.298" }} data-node-id="1:300" data-name="image 380">
             <img alt="" className="figma-layer-with-shadow" src={imgImage380} />
           </div>
           <div className="content-stretch flex flex-[1_0_0] flex-col gap-[32px] items-start min-w-px relative" data-node-id="1:301">
-            <p className="[word-break:break-word] font-overpass font-normal leading-[normal] relative shrink-0 text-[#161616] text-[36px] w-full" data-node-id="1:302">
+            <p className="case-heading [word-break:break-word] font-overpass font-normal leading-[normal] relative shrink-0 text-[#161616] text-[36px] w-full" data-node-id="1:302">
               How I documented for AI
             </p>
             <li className="ms-[calc(var(--list-marker-font-size,0)*1.5*0)]">
@@ -552,9 +559,9 @@ export default function DesignSystem() {
             </li>
           </div>
         </div>
-        <div className="bg-white content-stretch flex gap-[32px] items-center p-[24px] relative rounded-[16px] shrink-0" data-node-id="1:304">
-          <div className="content-stretch flex flex-col gap-[16px] items-start relative shrink-0" data-node-id="1:305">
-            <p className="[word-break:break-word] font-overpass font-bold leading-[normal] relative shrink-0 text-[#161616] text-[36px] whitespace-nowrap" data-node-id="1:306">
+        <div className="case-row bg-white content-stretch flex gap-[32px] items-center p-[24px] relative rounded-[16px] shrink-0" data-node-id="1:304">
+          <div className="case-copy content-stretch flex flex-col gap-[16px] items-start relative shrink-0" data-node-id="1:305">
+            <p className="case-heading [word-break:break-word] font-overpass font-bold leading-[normal] relative shrink-0 text-[#161616] text-[36px] whitespace-nowrap" data-node-id="1:306">
               Lo-FI
             </p>
             <div className="content-stretch flex items-center justify-end relative shrink-0" data-node-id="1:307">
@@ -571,19 +578,19 @@ export default function DesignSystem() {
             </div>
           </div>
           <div className="content-stretch flex flex-col items-center relative shrink-0 w-[441.34px]" data-node-id="1:310">
-            <div className="h-[102.74px] relative rounded-[16px] shrink-0 w-full" data-node-id="1:311" data-name="image 354">
+            <div className="fluid-figure h-[102.74px] relative rounded-[16px] shrink-0 w-full" style={{ "--figure-ratio": "441.34 / 102.74" }} data-node-id="1:311" data-name="image 354">
               <img alt="" className="figma-layer-with-shadow" src={imgImage354} />
             </div>
           </div>
         </div>
-        <div className="bg-white content-stretch flex gap-[32px] items-center p-[24px] relative rounded-[16px] shrink-0" data-node-id="1:312">
+        <div className="case-row bg-white content-stretch flex gap-[32px] items-center p-[24px] relative rounded-[16px] shrink-0" data-node-id="1:312">
           <div className="content-stretch flex flex-col items-center relative shrink-0 w-[441.34px]" data-node-id="1:313">
-            <div className="h-[104.146px] relative rounded-[16px] shrink-0 w-[441.338px]" data-node-id="1:314" data-name="image 405">
+            <div className="fluid-figure h-[104.146px] relative rounded-[16px] shrink-0 w-[441.338px]" style={{ "--figure-ratio": "441.338 / 104.146" }} data-node-id="1:314" data-name="image 405">
               <img alt="" className="figma-layer-with-shadow" src={imgImage405} />
             </div>
           </div>
-          <div className="content-stretch flex flex-col gap-[16px] items-end relative shrink-0" data-node-id="1:315">
-            <p className="[word-break:break-word] font-overpass font-bold leading-[normal] relative shrink-0 text-[#161616] text-[36px] whitespace-nowrap" data-node-id="1:316">
+          <div className="case-copy content-stretch flex flex-col gap-[16px] items-end relative shrink-0" data-node-id="1:315">
+            <p className="case-heading [word-break:break-word] font-overpass font-bold leading-[normal] relative shrink-0 text-[#161616] text-[36px] whitespace-nowrap" data-node-id="1:316">
               Mid-Fi
             </p>
             <div className="content-stretch flex items-center justify-end relative shrink-0" data-node-id="1:317">
@@ -600,9 +607,9 @@ export default function DesignSystem() {
             </div>
           </div>
         </div>
-        <div className="bg-white content-stretch flex gap-[32px] items-center p-[24px] relative rounded-[16px] shrink-0" data-node-id="1:320">
-          <div className="content-stretch flex flex-col gap-[16px] items-start relative shrink-0" data-node-id="1:321">
-            <p className="[word-break:break-word] font-overpass font-bold leading-[normal] relative shrink-0 text-[#161616] text-[36px] whitespace-nowrap" data-node-id="1:322">
+        <div className="case-row bg-white content-stretch flex gap-[32px] items-center p-[24px] relative rounded-[16px] shrink-0" data-node-id="1:320">
+          <div className="case-copy content-stretch flex flex-col gap-[16px] items-start relative shrink-0" data-node-id="1:321">
+            <p className="case-heading [word-break:break-word] font-overpass font-bold leading-[normal] relative shrink-0 text-[#161616] text-[36px] whitespace-nowrap" data-node-id="1:322">
               Hi-fi
             </p>
             <div className="content-stretch flex items-center justify-end relative shrink-0" data-node-id="1:323">
@@ -624,15 +631,15 @@ export default function DesignSystem() {
             </div>
           </div>
         </div>
-        <div className="content-stretch flex flex-col gap-[32px] h-[549px] items-center relative shrink-0 w-full" data-node-id="1:328">
+        <div className="result-section content-stretch flex flex-col gap-[32px] h-[549px] items-center relative shrink-0 w-full" data-node-id="1:328">
           <div className="content-stretch flex items-center justify-center relative shrink-0 w-full" data-node-id="1:329">
             <div className="bg-[#1d72cb] content-stretch flex flex-[1_0_0] flex-col items-start min-w-px p-[24px] relative rounded-[16px]" data-node-id="1:330">
-              <p className="[word-break:break-word] font-bartle leading-[normal] not-italic relative shrink-0 text-[#f8f9fc] text-[36px] w-full" data-node-id="1:331">
+              <p className="case-heading [word-break:break-word] font-bartle leading-[normal] not-italic relative shrink-0 text-[#f8f9fc] text-[36px] w-full" data-node-id="1:331">
                 Results
               </p>
             </div>
           </div>
-          <div className="content-stretch flex gap-[40px] items-center relative shrink-0 w-full" data-node-id="1:332">
+          <div className="metric-grid content-stretch flex gap-[40px] items-center relative shrink-0 w-full" data-node-id="1:332">
             <div className="content-stretch flex flex-[1_0_0] flex-col items-start min-w-px p-[10px] relative" data-node-id="1:333">
               <div className="bg-[rgba(29,114,203,0.2)] border border-[#007bff] border-solid content-stretch flex flex-col h-[150px] items-center justify-center p-[24px] relative rounded-[16px] shrink-0 w-full" data-node-id="1:334">
                 <div className="[word-break:break-word] font-overpass font-normal leading-[0] relative shrink-0 text-[#161616] text-[20px] text-center whitespace-nowrap" data-node-id="1:335">
@@ -658,7 +665,7 @@ export default function DesignSystem() {
               </div>
             </div>
           </div>
-          <div className="content-stretch flex gap-[40px] items-center relative shrink-0 w-full" data-node-id="1:342">
+          <div className="metric-grid content-stretch flex gap-[40px] items-center relative shrink-0 w-full" data-node-id="1:342">
             <div className="content-stretch flex flex-[1_0_0] flex-col items-start min-w-px p-[10px] relative" data-node-id="1:343">
               <div className="bg-[rgba(29,114,203,0.2)] border border-[#007bff] border-solid content-stretch flex flex-col h-[150px] items-center justify-center p-[24px] relative rounded-[16px] shrink-0 w-full" data-node-id="1:344">
                 <div className="[word-break:break-word] font-overpass font-normal leading-[0] relative shrink-0 text-[#161616] text-[20px] text-center whitespace-nowrap" data-node-id="1:345">
@@ -687,9 +694,9 @@ export default function DesignSystem() {
             </div>
           </div>
         </div>
-        <div className="content-stretch flex flex-col gap-[32px] items-center p-[24px] relative shrink-0" data-node-id="1:352">
+        <div className="reflection content-stretch flex flex-col gap-[32px] items-center p-[24px] relative shrink-0" data-node-id="1:352">
           <div className="content-stretch flex flex-col items-start relative shrink-0" data-node-id="1:353">
-            <p className="[word-break:break-word] font-overpass font-bold leading-[normal] relative shrink-0 text-[#161616] text-[36px] whitespace-nowrap" data-node-id="1:354">{`Reflection & Future Opportunities`}</p>
+            <p className="case-heading [word-break:break-word] font-overpass font-bold leading-[normal] relative shrink-0 text-[#161616] text-[36px] whitespace-nowrap" data-node-id="1:354">{`Reflection & Future Opportunities`}</p>
           </div>
           <div className="content-stretch flex items-center justify-center relative shrink-0" data-node-id="1:355">
             <div className="content-stretch flex flex-col items-end p-[24px] relative rounded-[16px] shrink-0 w-[1289.731px]" data-node-id="1:356">
