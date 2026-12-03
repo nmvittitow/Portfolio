@@ -1,7 +1,7 @@
 import React from 'react';
 import { SiteHeader, SiteFooter } from './SiteChrome';
 
-const portrait = `${import.meta.env.BASE_URL}assets/home-image407.png`;
+const portrait = `${import.meta.env.BASE_URL}assets/nicholas-portrait.png`;
 const arrow = `${import.meta.env.BASE_URL}assets/home-lucide-arrow-down-right4.svg`;
 
 const caseStudies = [
@@ -81,23 +81,25 @@ export default function Home() {
       <main>
         <section className="intro" aria-labelledby="intro-title">
           <div className="site-shell intro-layout">
-            <div className="intro-copy">
-              <p className="intro-role">UI / UX Designer &amp; Marketing Designer</p>
-              <h1 id="intro-title"><span>Nicholas</span><span>Vittitow</span></h1>
-              <p className="intro-summary">
-                I enjoy bridging the gap between human needs and business objectives through purposeful design.
-              </p>
+            <div className="intro-showcase">
+              <div className="intro-copy">
+                <h1 id="intro-title">Nicholas Vittitow</h1>
+                <p className="intro-summary">
+                  I enjoy bridging the gap between human needs and business objectives through purposeful design.
+                </p>
+              </div>
+              <div className="intro-art">
+                <span className="intro-masthead" aria-hidden="true">Portfolio</span>
+                <img className="intro-portrait" src={portrait} alt="Nicholas Vittitow" fetchPriority="high" />
+                <div className="intro-trace" aria-hidden="true"><span /></div>
+                <p className="intro-role">UI / UX Designer &amp; Marketing Designer</p>
+              </div>
               <div className="intro-actions">
                 <a className="portfolio-button primary-button" href="#projects">View projects <Arrow /></a>
                 <a className="portfolio-button secondary-button" href="#about">About me</a>
               </div>
+              <p className="intro-experience"><strong>2+</strong><span>Years of design experience</span></p>
             </div>
-            <figure className="intro-portrait">
-              <div className="portrait-stage">
-                <img src={portrait} alt="Nicholas Vittitow" fetchPriority="high" />
-              </div>
-              <figcaption>2+ years of design experience</figcaption>
-            </figure>
           </div>
         </section>
 
