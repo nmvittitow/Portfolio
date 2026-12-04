@@ -46,23 +46,6 @@ a:focus-visible {
 }
 
 @container portfolio (width > 1440px) {
-  .portfolio-page {
-    --wide-content-gutter: max(120px, calc((100cqw - 1600px) / 2));
-  }
-
-  .home-hero {
-    gap: clamp(48px, calc(48px + (100cqw - 1440px) / 4), 240px);
-  }
-
-  .about-layout,
-  .project-list {
-    padding-inline: var(--wide-content-gutter);
-  }
-
-  .case-hero {
-    padding-inline: max(24px, calc((100cqw - 1600px) / 2));
-  }
-
   .case-study {
     padding-inline: calc((100cqw - 1200px) / 2);
   }
@@ -75,128 +58,10 @@ a:focus-visible {
     --content-gap: clamp(1.25rem, 3vw, 3rem);
   }
 
-  .portfolio-page > footer {
-    padding: clamp(3rem, 8vw, 6rem) var(--page-gutter) 1.5rem;
-  }
-
-  .portfolio-page > footer > div {
-    max-width: 100%;
-    gap: var(--content-gap);
-  }
-
-  .home-hero,
-  .about-layout,
-  .case-hero {
-    display: grid;
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: var(--content-gap);
-    height: auto;
-    padding: var(--section-space) var(--page-gutter);
-  }
-
-  .hero-copy,
-  .about-layout > div {
-    width: 100%;
-    min-width: 0;
-  }
-
-  .hero-copy,
-  .case-hero > :first-child {
-    container-type: inline-size;
-    width: 100%;
-  }
-
-  .hero-title {
-    width: 100%;
-    min-width: 0;
-    font-size: clamp(1.5rem, 7.3cqi, 3.5rem);
-    word-break: normal;
-  }
-
-  .hero-role {
-    font-size: clamp(1rem, 2.15vw, 1.5rem);
-  }
-
-  .home-portrait {
-    width: min(100%, 35.625rem);
-    height: auto;
-    aspect-ratio: 1;
-    justify-self: center;
-  }
-
-  .home-portrait > div {
-    width: 100%;
-    height: 100%;
-  }
-
-  .button-row {
-    flex-wrap: wrap;
-    gap: 0.75rem;
-  }
-
-  .about-layout {
-    align-items: start;
-  }
-
-  .about-layout > div {
-    gap: 1.25rem;
-  }
-
-  .badge-list {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 0.5rem;
-    width: 100%;
-    height: auto;
-  }
-
-  .badge-list > div {
-    position: static;
-  }
-
-  .project-list {
-    gap: var(--content-gap);
-    padding: var(--section-space) var(--page-gutter);
-  }
-
-  .project-heading {
-    font-size: clamp(2rem, 5vw, 3.5rem);
-  }
-
-  .project-card {
-    display: grid;
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-    align-items: center;
-    gap: var(--content-gap);
-    width: 100%;
-    height: auto;
-    padding: clamp(1rem, 3vw, 2rem);
-  }
-
-  .project-copy {
-    gap: 1rem;
-    height: auto;
-  }
-
-  .project-copy h3 {
-    font-size: clamp(1.35rem, 2.8vw, 2rem);
-  }
-
-  .project-visual {
-    height: auto;
-  }
-
   .fluid-figure {
     max-width: 100%;
     height: auto;
     aspect-ratio: var(--figure-ratio);
-  }
-
-  .case-hero .hero-visual {
-    min-width: 0;
-    max-width: 100%;
-    padding-inline: 0;
-    justify-self: center;
   }
 
   .case-study {
@@ -337,24 +202,6 @@ a:focus-visible {
 }
 
 @media (width <= 900px) {
-  .home-hero,
-  .case-hero {
-    grid-template-columns: minmax(0, 1fr);
-    justify-items: center;
-  }
-
-  .home-hero .hero-title {
-    text-align: left;
-  }
-
-  .home-portrait {
-    max-width: 20rem;
-  }
-
-  .case-hero .hero-visual {
-    max-width: min(100%, 32rem);
-  }
-
   .case-intro,
   .case-row,
   .case-row-inner {
@@ -405,69 +252,7 @@ a:focus-visible {
     --page-gutter: clamp(1rem, 5vw, 2rem);
   }
 
-  .about-layout,
-  .project-card {
-    grid-template-columns: minmax(0, 1fr);
-  }
-
-  .portfolio-page > header {
-    padding-inline: var(--page-gutter);
-    gap: 0.5rem;
-    overflow: visible;
-  }
-
-  .portfolio-page > header > div {
-    gap: 0.25rem;
-  }
-
-  .portfolio-page > header > div > * {
-    width: auto;
-    min-height: 44px;
-    padding-inline: clamp(0.25rem, 1.4vw, 0.75rem);
-  }
-
-  .portfolio-page > header > div p {
-    font-size: clamp(0.75rem, 3vw, 1rem);
-  }
-
   .portfolio-page a[data-name="Button"] {
     min-height: 44px;
-  }
-
-  .portfolio-page > footer > div {
-    flex-direction: column;
-    align-items: start;
-    width: 100%;
-  }
-
-  .portfolio-page > footer > div > div {
-    width: 100%;
-  }
-
-  .portfolio-page > footer > div > div:first-child p {
-    font-size: clamp(2.5rem, 10vw, 4.5rem);
-    text-align: left;
-  }
-
-  .portfolio-page > footer > div > div:last-child > div {
-    display: grid;
-    grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr);
-    gap: 0.5rem;
-    width: 100%;
-  }
-
-  .portfolio-page > footer > div > div:last-child > div > a {
-    grid-column: 1 / -1;
-    justify-self: start;
-  }
-
-  .portfolio-page > footer :where([data-name="Button"]) {
-    width: auto;
-  }
-
-  .portfolio-page > footer > p {
-    font-size: 0.875rem;
-    white-space: normal;
-    text-align: center;
   }
 }

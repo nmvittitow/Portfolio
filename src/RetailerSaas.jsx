@@ -1,4 +1,5 @@
 import React from 'react';
+import { SiteHeader, SiteFooter } from './SiteChrome';
 
 const imgImage386 = `${import.meta.env.BASE_URL}assets/retailer-saas-image386.png`;
 const imgImage401 = `${import.meta.env.BASE_URL}assets/retailer-saas-image401.png`;
@@ -18,38 +19,14 @@ const imgList = `${import.meta.env.BASE_URL}assets/retailer-saas-list.svg`;
 
 export default function RetailerSaas() {
   return (
-    <div className="portfolio-page bg-white content-stretch flex flex-col items-center relative size-full" data-node-id="1:545" data-name="Desktop - 13">
-      <header className="bg-[#f8f9fc] content-stretch flex items-center justify-between overflow-clip px-[24px] py-[10px] relative shadow-[0px_8px_16px_0px_rgba(89,186,227,0.25)] shrink-0 w-full" data-node-id="1:546" data-name="Navbar">
-        <a href="index.html" className="[word-break:break-word] font-bartle leading-[normal] not-italic relative shrink-0 text-[#196ec7] text-[24px] text-center whitespace-nowrap" data-node-id="1:547">
-          NV
-        </a>
-        <div className="content-stretch flex gap-[16px] items-center relative shrink-0" data-node-id="1:548">
-          <a href="index.html#projects" className="bg-[#f8f9fc] content-stretch flex items-center justify-center p-[8px] relative rounded-[4px] shrink-0 w-[120px]" data-node-id="1:549" data-name="Button">
-            <p className="[word-break:break-word] font-overpass font-bold leading-[normal] relative shrink-0 text-[#161616] text-[16px] whitespace-nowrap" data-node-id="1:550">
-              Projects
-            </p>
-          </a>
-          <a href="index.html#about" className="bg-[#f8f9fc] content-stretch flex items-center justify-center p-[8px] relative rounded-[4px] shrink-0 w-[120px]" data-node-id="1:551" data-name="Button">
-            <p className="[word-break:break-word] font-overpass font-bold leading-[normal] relative shrink-0 text-[#161616] text-[16px] whitespace-nowrap" data-node-id="1:552">
-              About
-            </p>
-          </a>
-          <div aria-disabled="true" className="bg-[#f8f9fc] content-stretch flex items-center justify-center p-[8px] relative rounded-[4px] shrink-0 w-[120px]" data-node-id="1:553" data-name="Button">
-            <p className="[word-break:break-word] font-overpass font-bold leading-[normal] relative shrink-0 text-[#161616] text-[16px] whitespace-nowrap" data-node-id="1:554">
-              Resume
-            </p>
-          </div>
-        </div>
-      </header>
-      <div className="case-hero bg-[#1d72cb] content-stretch flex gap-[48px] h-[800px] items-center justify-center pb-[21px] pl-[24px] relative shrink-0 w-full" data-node-id="1:555" data-name="50">
+    <div className="portfolio-page portfolio-case bg-white content-stretch flex flex-col items-center relative size-full" data-node-id="1:545" data-name="Desktop - 13">
+      <SiteHeader />
+      <div className="case-hero case-hero-retailer bg-[#1d72cb] content-stretch flex gap-[48px] h-[800px] items-center justify-center pb-[21px] pl-[24px] relative shrink-0 w-full" data-node-id="1:555" data-name="50">
         <div className="content-stretch flex flex-[1_0_0] flex-col gap-[10px] items-center justify-center min-w-px relative" data-node-id="1:556">
-          <div className="hero-title [word-break:break-word] font-bartle leading-[0] min-w-full not-italic relative shrink-0 text-[#e8f3f9] text-[56px] text-center w-[min-content]" data-node-id="1:557">
-            <p className="leading-[normal] mb-0">KwikKart Retailer</p>
-            <p className="leading-[normal]">SaaS</p>
-          </div>
+          <h1 className="hero-title" data-node-id="1:557">KwikKart Retailer SaaS</h1>
           <a href="#case-study" className="bg-[#f8f9fc] border border-[#1d72cb] border-solid content-stretch flex gap-[16px] h-[40px] items-center px-[24px] py-[8px] relative rounded-[9999999px] shrink-0" data-node-id="1:558" data-name="Button">
             <p className="[word-break:break-word] font-overpass font-bold leading-[normal] relative shrink-0 text-[#196ec7] text-[16px] whitespace-nowrap" data-node-id="1:559">
-              Take a Look
+              Read case study
             </p>
             <div className="relative shrink-0 size-[24px]" data-node-id="1:560" data-name="lucide/arrow-down-right">
               <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgLucideArrowDownRight} />
@@ -127,20 +104,20 @@ export default function RetailerSaas() {
         </div>
         <div className="case-row content-stretch flex gap-[48px] items-center justify-center relative shrink-0 w-[1200px]" data-node-id="1:591">
           <div className="flex flex-[1_0_0] flex-row items-center self-stretch" data-node-id="1:592">
-            <div className="[word-break:break-word] bg-[#1d72cb] content-stretch flex flex-[1_0_0] flex-col gap-[27px] h-full items-center leading-[normal] min-w-px p-[24px] relative rounded-[8px]">
-              <p className="case-heading font-bartle not-italic relative shrink-0 text-[#f8f9fc] text-[36px] w-full" data-node-id="1:593">
+            <div className="problem-panel [word-break:break-word] bg-[#1d72cb] content-stretch flex flex-[1_0_0] flex-col gap-[27px] h-full items-center leading-[normal] min-w-px p-[24px] relative rounded-[8px]">
+              <h2 className="case-heading font-bartle not-italic relative shrink-0 text-[#f8f9fc] text-[36px] w-full" data-node-id="1:593">
                 Problem
-              </p>
+              </h2>
               <p className="case-body-large font-overpass font-bold relative shrink-0 text-[24px] text-white w-full" data-node-id="1:594">
                 Designing for Scalability and AI Integration.
               </p>
               <p className="font-overpass font-normal relative shrink-0 text-[16px] text-white w-full" data-node-id="1:595">{`Retail employees face fragmented workflows, limited operational visibility, and manual processes that make identifying and resolving issues a slow process. `}</p>
             </div>
           </div>
-          <div className="[word-break:break-word] border border-[#007bff] border-solid content-stretch flex flex-[1_0_0] flex-col gap-[27px] items-start min-w-px p-[24px] relative rounded-[8px] text-[#161616]" data-node-id="1:596">
-            <p className="case-heading font-bartle leading-[normal] not-italic relative shrink-0 text-[36px] w-full" data-node-id="1:597">
+          <div className="impact-panel [word-break:break-word] border border-[#007bff] border-solid content-stretch flex flex-[1_0_0] flex-col gap-[27px] items-start min-w-px p-[24px] relative rounded-[8px] text-[#161616]" data-node-id="1:596">
+            <h2 className="case-heading font-bartle leading-[normal] not-italic relative shrink-0 text-[36px] w-full" data-node-id="1:597">
               Impact
-            </p>
+            </h2>
             <ul className="block font-overpass font-normal leading-[0] relative shrink-0 text-[16px] w-full" data-node-id="1:598">
               <li className="leading-[normal] list-disc ms-[24px]">
                 <span className="[word-break:break-word] font-overpass font-bold">Simplified Data Analysis:</span>
@@ -172,9 +149,9 @@ export default function RetailerSaas() {
           </div>
           <div className="case-copy flex flex-[1_0_0] flex-row items-center self-stretch" data-node-id="1:604">
             <div className="[word-break:break-word] content-stretch flex flex-[1_0_0] flex-col gap-[32px] h-full items-start justify-center min-w-px relative text-[#161616]">
-              <p className="case-heading font-overpass font-bold leading-[normal] relative shrink-0 text-[36px] w-full" data-node-id="1:605">
+              <h2 className="case-heading font-overpass font-bold leading-[normal] relative shrink-0 text-[36px] w-full" data-node-id="1:605">
                 Exploration / Audit Process
-              </p>
+              </h2>
               <div className="font-overpass font-normal leading-[0] relative shrink-0 text-[0px] w-full" data-node-id="1:606">
                 <li className="mb-0 ms-[calc(var(--list-marker-font-size,0)*1.5*0)]">
                   <span className="leading-[normal] text-[16px]">The initial exploration and audit focused on understanding retailer requirements, identifying essential functionality, and evaluating data relationships. This process established the scope, information architecture, and analytical requirements needed to develop the Retailer SaaS.</span>
@@ -207,9 +184,9 @@ export default function RetailerSaas() {
           <div className="flex flex-[1_0_0] flex-row items-center self-stretch" data-node-id="1:608">
             <div className="case-row-inner content-stretch flex flex-[1_0_0] gap-[32px] h-full items-center min-w-px py-[32px] relative">
               <div className="case-copy [word-break:break-word] content-stretch flex flex-[1_0_0] flex-col gap-[32px] items-start min-w-px relative text-[#161616]" data-node-id="1:609">
-                <p className="case-heading font-overpass font-bold leading-[normal] relative shrink-0 text-[36px] w-full" data-node-id="1:610">
+                <h2 className="case-heading font-overpass font-bold leading-[normal] relative shrink-0 text-[36px] w-full" data-node-id="1:610">
                   Discoverability / Exploration
-                </p>
+                </h2>
                 <div className="font-overpass font-normal leading-[0] relative shrink-0 text-[0px] w-full" data-node-id="1:611">
                   <li className="mb-0 ms-[calc(var(--list-marker-font-size,0)*1.5*0)]">
                     <span className="leading-[normal] text-[16px]">The initial exploration and audit focused on understanding retailer needs, complex datasets, and essential analytical workflows, establishing the foundation for an intuitive, data-driven SaaS experience.</span>
@@ -250,9 +227,9 @@ export default function RetailerSaas() {
               <img alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgCampaignManagementImg1} />
             </div>
             <div className="case-copy [word-break:break-word] content-stretch flex flex-col gap-[32px] items-start leading-[normal] relative shrink-0 text-[#161616] w-[711px]" data-node-id="1:617">
-              <p className="case-heading font-overpass font-bold relative shrink-0 text-[36px] w-full" data-node-id="1:618">
+              <h2 className="case-heading font-overpass font-bold relative shrink-0 text-[36px] w-full" data-node-id="1:618">
                 Optimized for information
-              </p>
+              </h2>
               <p className="font-overpass font-normal relative shrink-0 text-[16px] w-full" data-node-id="1:619">
                 I designed a scalable library of data visualization components that transform complex retail data into clear, actionable insights. By establishing consistent visual hierarchies, intuitive charts, KPI cards, and interactive data tables, I enabled users to quickly identify trends, recognize anomalies, and evaluate operational performance. Each component was designed with usability, consistency, and scalability in mind, allowing users to spend less time interpreting data and more time making informed decisions.
               </p>
@@ -262,9 +239,9 @@ export default function RetailerSaas() {
         <div className="case-row content-stretch flex gap-[32px] items-center relative shrink-0 w-full" data-node-id="1:620">
           <div className="content-stretch flex flex-[1_0_0] flex-col items-center min-w-px relative" data-node-id="1:621">
             <div className="case-copy content-stretch flex flex-col gap-[32px] items-start relative shrink-0 w-full" data-node-id="1:622">
-              <p className="case-heading [word-break:break-word] font-overpass font-normal leading-[normal] relative shrink-0 text-[#161616] text-[36px] w-full" data-node-id="1:623">
+              <h2 className="case-heading [word-break:break-word] font-overpass font-normal leading-[normal] relative shrink-0 text-[#161616] text-[36px] w-full" data-node-id="1:623">
                 Functionality and understanding Data Visulaization
-              </p>
+              </h2>
               <li className="ms-[calc(var(--list-marker-font-size,0)*1.5*0)]">
                 <span className="leading-[normal] text-[16px]">The focus was on transforming complex retail data into intuitive, digestible visualizations while prioritizing functionality and usability. Through clear information hierarchies, interactive charts, and purposeful component design, users can quickly interpret data, identify trends, and make informed decisions without unnecessary cognitive load.</span>
               </li>
@@ -286,9 +263,9 @@ export default function RetailerSaas() {
             <img alt="" className="figma-layer-with-shadow" src={imgImage380} />
           </div>
           <div className="case-copy content-stretch flex flex-[1_0_0] flex-col gap-[32px] items-start min-w-px relative" data-node-id="1:631">
-            <p className="case-heading [word-break:break-word] font-overpass font-normal leading-[normal] relative shrink-0 text-[#161616] text-[36px] w-full" data-node-id="1:632">
+            <h2 className="case-heading [word-break:break-word] font-overpass font-normal leading-[normal] relative shrink-0 text-[#161616] text-[36px] w-full" data-node-id="1:632">
               How I documented for AI
-            </p>
+            </h2>
             <li className="ms-[calc(var(--list-marker-font-size,0)*1.5*0)]">
               <span className="leading-[normal] text-[16px]">Structured documentation, standardized naming conventions, and clearly defined component rules establish a foundation for AI-assisted design, enabling faster iteration without compromising usability or design integrity.</span>
             </li>
@@ -296,9 +273,9 @@ export default function RetailerSaas() {
         </div>
         <div className="case-row bg-white content-stretch flex gap-[32px] items-center p-[24px] relative rounded-[16px] shrink-0 w-full" data-node-id="1:634">
           <div className="case-copy content-stretch flex flex-col gap-[16px] items-start relative shrink-0" data-node-id="1:635">
-            <p className="case-heading [word-break:break-word] font-overpass font-bold leading-[normal] relative shrink-0 text-[#161616] text-[36px] whitespace-nowrap" data-node-id="1:636">
+            <h2 className="case-heading [word-break:break-word] font-overpass font-bold leading-[normal] relative shrink-0 text-[#161616] text-[36px] whitespace-nowrap" data-node-id="1:636">
               Lo-FI
-            </p>
+            </h2>
             <div className="content-stretch flex items-center justify-end relative shrink-0" data-node-id="1:637">
               <div className="bg-white content-stretch flex flex-col items-center p-[24px] relative rounded-[16px] shrink-0 w-[633px]" data-node-id="1:638">
                 <div className="[word-break:break-word] font-overpass font-normal leading-[0] relative shrink-0 text-[#161616] text-[0px] w-full" data-node-id="1:639">
@@ -321,9 +298,9 @@ export default function RetailerSaas() {
             <img alt="" className="figma-layer-with-shadow" src={imgImage403} />
           </div>
           <div className="case-copy content-stretch flex flex-col gap-[16px] items-end relative shrink-0" data-node-id="1:643">
-            <p className="case-heading [word-break:break-word] font-overpass font-bold leading-[normal] relative shrink-0 text-[#161616] text-[36px] whitespace-nowrap" data-node-id="1:644">
+            <h2 className="case-heading [word-break:break-word] font-overpass font-bold leading-[normal] relative shrink-0 text-[#161616] text-[36px] whitespace-nowrap" data-node-id="1:644">
               Mid-Fi
-            </p>
+            </h2>
             <div className="content-stretch flex items-center justify-end relative shrink-0" data-node-id="1:645">
               <div className="bg-white content-stretch flex flex-col items-center p-[24px] relative rounded-[16px] shrink-0 w-[633px]" data-node-id="1:646">
                 <div className="[word-break:break-word] font-overpass font-normal leading-[0] relative shrink-0 text-[#161616] text-[24px] text-right w-full" data-node-id="1:647">
@@ -340,9 +317,9 @@ export default function RetailerSaas() {
         </div>
         <div className="case-row bg-white content-stretch flex gap-[32px] items-center p-[24px] relative rounded-[16px] shrink-0 w-full" data-node-id="1:648">
           <div className="case-copy content-stretch flex flex-col gap-[16px] items-start relative shrink-0" data-node-id="1:649">
-            <p className="case-heading [word-break:break-word] font-overpass font-bold leading-[normal] relative shrink-0 text-[#161616] text-[36px] whitespace-nowrap" data-node-id="1:650">
+            <h2 className="case-heading [word-break:break-word] font-overpass font-bold leading-[normal] relative shrink-0 text-[#161616] text-[36px] whitespace-nowrap" data-node-id="1:650">
               Hi-fi
-            </p>
+            </h2>
             <div className="content-stretch flex items-center justify-end relative shrink-0" data-node-id="1:651">
               <div className="bg-white content-stretch flex flex-col items-center p-[24px] relative rounded-[16px] shrink-0 w-[633px]" data-node-id="1:652">
                 <div className="[word-break:break-word] font-overpass font-normal leading-[0] relative shrink-0 text-[#161616] text-[0px] w-full" data-node-id="1:653">
@@ -370,9 +347,9 @@ export default function RetailerSaas() {
             </p>
           </div>
           <div className="case-copy content-stretch flex flex-col gap-[16px] items-start relative shrink-0" data-node-id="1:659">
-            <p className="case-heading [word-break:break-word] font-overpass font-bold leading-[normal] relative shrink-0 text-[#161616] text-[36px] whitespace-nowrap" data-node-id="1:660">
+            <h2 className="case-heading [word-break:break-word] font-overpass font-bold leading-[normal] relative shrink-0 text-[#161616] text-[36px] whitespace-nowrap" data-node-id="1:660">
               Final Approved
-            </p>
+            </h2>
             <div className="content-stretch flex items-center justify-end relative shrink-0" data-node-id="1:661">
               <div className="bg-white content-stretch flex flex-col items-center p-[24px] relative rounded-[16px] shrink-0 w-[633px]" data-node-id="1:662">
                 <div className="[word-break:break-word] font-overpass font-normal leading-[0] relative shrink-0 text-[#161616] text-[0px] w-full" data-node-id="1:663">
@@ -389,9 +366,9 @@ export default function RetailerSaas() {
         </div>
         <div className="test-section content-stretch flex flex-col gap-[32px] items-center p-[24px] relative rounded-[16px] shrink-0 w-full" data-node-id="1:664">
           <div className="content-stretch flex flex-col items-start relative shrink-0" data-node-id="1:665">
-            <p className="case-heading [word-break:break-word] font-bartle leading-[normal] not-italic relative shrink-0 text-[#1d72cb] text-[36px] w-[1115.383px]" data-node-id="1:666">
+            <h2 className="case-heading [word-break:break-word] font-bartle leading-[normal] not-italic relative shrink-0 text-[#1d72cb] text-[36px] w-[1115.383px]" data-node-id="1:666">
               Test and Learn
-            </p>
+            </h2>
           </div>
           <div className="testing-preview aspect-[745/494] content-stretch flex flex-col items-start overflow-clip relative rounded-[42px] shrink-0 w-full" data-node-id="1:667">
             <div className="content-stretch flex flex-[1_0_0] flex-col items-center min-h-px overflow-clip relative w-full" data-node-id="1:668">
@@ -404,9 +381,9 @@ export default function RetailerSaas() {
         <div className="result-section content-stretch flex flex-col gap-[32px] items-center relative shrink-0 w-full" data-node-id="1:670">
           <div className="content-stretch flex items-center justify-center relative shrink-0 w-full" data-node-id="1:671">
             <div className="bg-[#1d72cb] content-stretch flex flex-[1_0_0] flex-col items-start min-w-px p-[24px] relative rounded-[16px]" data-node-id="1:672">
-              <p className="case-heading [word-break:break-word] font-bartle leading-[normal] not-italic relative shrink-0 text-[#f8f9fc] text-[36px] w-full" data-node-id="1:673">
+              <h2 className="case-heading [word-break:break-word] font-bartle leading-[normal] not-italic relative shrink-0 text-[#f8f9fc] text-[36px] w-full" data-node-id="1:673">
                 Results
-              </p>
+              </h2>
             </div>
           </div>
           <div className="metric-grid content-stretch flex gap-[40px] items-center relative shrink-0 w-full" data-node-id="1:674">
@@ -438,7 +415,7 @@ export default function RetailerSaas() {
         </div>
         <div className="reflection content-stretch flex flex-col gap-[32px] items-center p-[24px] relative shrink-0" data-node-id="1:684">
           <div className="content-stretch flex flex-col items-start relative shrink-0" data-node-id="1:685">
-            <p className="case-heading [word-break:break-word] font-overpass font-bold leading-[normal] relative shrink-0 text-[#161616] text-[36px] whitespace-nowrap" data-node-id="1:686">{`Reflection & Future Opportunities`}</p>
+            <h2 className="case-heading [word-break:break-word] font-overpass font-bold leading-[normal] relative shrink-0 text-[#161616] text-[36px] whitespace-nowrap" data-node-id="1:686">{`Reflection & Future Opportunities`}</h2>
           </div>
           <div className="content-stretch flex items-center justify-center relative shrink-0" data-node-id="1:687">
             <div className="content-stretch flex flex-col items-end p-[24px] relative rounded-[16px] shrink-0 w-[1289.731px]" data-node-id="1:688">
@@ -457,52 +434,7 @@ export default function RetailerSaas() {
           </div>
         </div>
       </main>
-      <footer className="bg-[#1d72cb] content-stretch flex flex-col gap-[24px] items-center justify-center overflow-clip pb-[10px] pt-[120px] px-[24px] relative shadow-[0px_8px_16px_0px_rgba(89,186,227,0.25)] shrink-0 w-full" data-node-id="1:690" data-name="Navbar">
-        <div className="border-b border-solid border-white content-stretch flex gap-[120px] items-center pb-[16px] relative shrink-0" data-node-id="1:691">
-          <div className="content-stretch flex flex-col items-start relative shrink-0 w-[253.875px]" data-node-id="1:692">
-            <p className="[word-break:break-word] font-bartle leading-[normal] not-italic relative shrink-0 text-[96px] text-center text-white w-full" data-node-id="1:693">
-              NV
-            </p>
-          </div>
-          <div className="content-stretch flex items-center relative shrink-0" data-node-id="1:694">
-            <div className="content-stretch flex gap-[24px] items-start relative shrink-0" data-node-id="1:695">
-              <a href="index.html" className="content-stretch flex items-center justify-center p-[8px] relative rounded-[4px] shrink-0 w-[120px]" data-node-id="1:696" data-name="Button">
-                <p className="[word-break:break-word] font-overpass font-bold leading-[normal] relative shrink-0 text-[18px] text-white whitespace-nowrap" data-node-id="1:697">
-                  Home
-                </p>
-              </a>
-              <div className="[word-break:break-word] content-stretch flex flex-col gap-[8px] items-center justify-center leading-[normal] p-[8px] relative rounded-[4px] shrink-0 text-white" data-node-id="1:698" data-name="Button">
-                <a href="index.html#projects" className="font-overpass font-bold relative shrink-0 text-[18px] w-full" data-node-id="1:699">
-                  Projects
-                </a>
-                <a href="design-system.html" className="font-overpass font-light relative shrink-0 text-[14px] w-full" data-node-id="1:700">
-                  SaaS Design System
-                </a>
-                <a href="employee-tablet.html" className="font-overpass font-light relative shrink-0 text-[14px] w-full" data-node-id="1:701">
-                  Employee Tablet
-                </a>
-                <a href="retailer-saas.html" className="font-overpass font-light relative shrink-0 text-[14px] w-full" data-node-id="1:702">
-                  Retailer SaaS
-                </a>
-              </div>
-              <div className="[word-break:break-word] content-stretch flex flex-col gap-[8px] items-center justify-center leading-[normal] p-[8px] relative rounded-[4px] shrink-0 text-white w-[208px]" data-node-id="1:703" data-name="Button">
-                <a href="index.html#about" className="font-overpass font-bold relative shrink-0 text-[18px] w-full" data-node-id="1:704">
-                  About
-                </a>
-                <a href="index.html#about" className="font-overpass font-light relative shrink-0 text-[14px] w-full" data-node-id="1:705">
-                  About Me
-                </a>
-                <p aria-disabled="true" className="font-overpass font-light relative shrink-0 text-[14px] w-full" data-node-id="1:706">
-                  Resume
-                </p>
-              </div>
-            </div>
-          </div>
-        </div>
-        <p className="[word-break:break-word] font-overpass font-bold leading-[normal] relative shrink-0 text-[16px] text-white whitespace-nowrap" data-node-id="1:707">
-          © 2026 Nicholas Vittitow
-        </p>
-      </footer>
+      <SiteFooter />
     </div>
   );
 }

@@ -1,4 +1,5 @@
 import React from 'react';
+import { SiteHeader, SiteFooter } from './SiteChrome';
 import ScalableArtwork from './ScalableArtwork';
 
 const imgF129672BDa6E402590223064A850764D4 = `${import.meta.env.BASE_URL}assets/employee-tablet-f129672-bda6-e402590223064-a850764-d4.png`;
@@ -26,37 +27,14 @@ const imgRectangle475 = `${import.meta.env.BASE_URL}assets/employee-tablet-recta
 
 export default function EmployeeTablet() {
   return (
-    <div className="portfolio-page bg-white content-stretch flex flex-col items-center relative size-full" data-node-id="1:376" data-name="Desktop - 12">
-      <header className="bg-[#f8f9fc] content-stretch flex items-center justify-between overflow-clip px-[24px] py-[10px] relative shadow-[0px_8px_16px_0px_rgba(89,186,227,0.25)] shrink-0 w-full" data-node-id="1:377" data-name="Navbar">
-        <a href="index.html" className="[word-break:break-word] font-bartle leading-[normal] not-italic relative shrink-0 text-[#196ec7] text-[24px] text-center whitespace-nowrap" data-node-id="1:378">
-          NV
-        </a>
-        <div className="content-stretch flex gap-[16px] items-center relative shrink-0" data-node-id="1:379">
-          <a href="index.html#projects" className="bg-[#f8f9fc] content-stretch flex items-center justify-center p-[8px] relative rounded-[4px] shrink-0 w-[120px]" data-node-id="1:380" data-name="Button">
-            <p className="[word-break:break-word] font-overpass font-bold leading-[normal] relative shrink-0 text-[#161616] text-[16px] whitespace-nowrap" data-node-id="1:381">
-              Projects
-            </p>
-          </a>
-          <a href="index.html#about" className="bg-[#f8f9fc] content-stretch flex items-center justify-center p-[8px] relative rounded-[4px] shrink-0 w-[120px]" data-node-id="1:382" data-name="Button">
-            <p className="[word-break:break-word] font-overpass font-bold leading-[normal] relative shrink-0 text-[#161616] text-[16px] whitespace-nowrap" data-node-id="1:383">
-              About
-            </p>
-          </a>
-          <div aria-disabled="true" className="bg-[#f8f9fc] content-stretch flex items-center justify-center p-[8px] relative rounded-[4px] shrink-0 w-[120px]" data-node-id="1:384" data-name="Button">
-            <p className="[word-break:break-word] font-overpass font-bold leading-[normal] relative shrink-0 text-[#161616] text-[16px] whitespace-nowrap" data-node-id="1:385">
-              Resume
-            </p>
-          </div>
-        </div>
-      </header>
-      <div className="case-hero bg-[#1d72cb] content-stretch flex gap-[48px] h-[800px] items-center justify-center pb-[21px] pl-[24px] relative shrink-0 w-full" data-node-id="1:386" data-name="50">
+    <div className="portfolio-page portfolio-case bg-white content-stretch flex flex-col items-center relative size-full" data-node-id="1:376" data-name="Desktop - 12">
+      <SiteHeader />
+      <div className="case-hero case-hero-tablet bg-[#1d72cb] content-stretch flex gap-[48px] h-[800px] items-center justify-center pb-[21px] pl-[24px] relative shrink-0 w-full" data-node-id="1:386" data-name="50">
         <div className="content-stretch flex flex-[1_0_0] flex-col gap-[10px] items-center justify-center min-w-px relative" data-node-id="1:387">
-          <p className="hero-title [word-break:break-word] font-bartle leading-[normal] min-w-full not-italic relative shrink-0 text-[#e8f3f9] text-[56px] text-center w-[min-content]" data-node-id="1:388">
-            KwikKart Employee Tablet
-          </p>
+          <h1 className="hero-title" data-node-id="1:388">KwikKart Employee Tablet</h1>
           <a href="#case-study" className="bg-[#f8f9fc] border border-[#1d72cb] border-solid content-stretch flex gap-[16px] h-[40px] items-center px-[24px] py-[8px] relative rounded-[9999999px] shrink-0" data-node-id="1:389" data-name="Button">
             <p className="[word-break:break-word] font-overpass font-bold leading-[normal] relative shrink-0 text-[#196ec7] text-[16px] whitespace-nowrap" data-node-id="1:390">
-              Take a Look
+              Read case study
             </p>
             <div className="relative shrink-0 size-[24px]" data-node-id="1:391" data-name="lucide/arrow-down-right">
               <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgLucideArrowDownRight} />
@@ -134,20 +112,20 @@ export default function EmployeeTablet() {
         </div>
         <div className="case-row content-stretch flex gap-[48px] items-center justify-center relative shrink-0 w-[1200px]" data-node-id="1:421">
           <div className="flex flex-[1_0_0] flex-row items-center self-stretch" data-node-id="1:422">
-            <div className="[word-break:break-word] bg-[#1d72cb] content-stretch flex flex-[1_0_0] flex-col gap-[27px] h-full items-center leading-[normal] min-w-px p-[24px] relative rounded-[8px]">
-              <p className="case-heading font-bartle not-italic relative shrink-0 text-[#f8f9fc] text-[36px] w-full" data-node-id="1:423">
+            <div className="problem-panel [word-break:break-word] bg-[#1d72cb] content-stretch flex flex-[1_0_0] flex-col gap-[27px] h-full items-center leading-[normal] min-w-px p-[24px] relative rounded-[8px]">
+              <h2 className="case-heading font-bartle not-italic relative shrink-0 text-[#f8f9fc] text-[36px] w-full" data-node-id="1:423">
                 Problem
-              </p>
+              </h2>
               <p className="case-body-large font-overpass font-bold relative shrink-0 text-[24px] text-white w-full" data-node-id="1:424">
                 Designing for Scalability and AI Integration.
               </p>
               <p className="font-overpass font-normal relative shrink-0 text-[16px] text-white w-full" data-node-id="1:425">{`Retail employees face fragmented workflows, limited operational visibility, and manual processes that make identifying and resolving issues a slow process. `}</p>
             </div>
           </div>
-          <div className="[word-break:break-word] border border-[#007bff] border-solid content-stretch flex flex-[1_0_0] flex-col gap-[27px] items-start min-w-px p-[24px] relative rounded-[8px] text-[#161616]" data-node-id="1:426">
-            <p className="case-heading font-bartle leading-[normal] not-italic relative shrink-0 text-[36px] w-full" data-node-id="1:427">
+          <div className="impact-panel [word-break:break-word] border border-[#007bff] border-solid content-stretch flex flex-[1_0_0] flex-col gap-[27px] items-start min-w-px p-[24px] relative rounded-[8px] text-[#161616]" data-node-id="1:426">
+            <h2 className="case-heading font-bartle leading-[normal] not-italic relative shrink-0 text-[36px] w-full" data-node-id="1:427">
               Impact
-            </p>
+            </h2>
             <ul className="block font-overpass font-normal leading-[0] relative shrink-0 text-[16px] w-full" data-node-id="1:428">
               <li className="leading-[normal] list-disc ms-[24px]">
                 <span className="[word-break:break-word] font-overpass font-bold">Streamlined Retail Operations:</span>
@@ -188,9 +166,9 @@ export default function EmployeeTablet() {
           </div>
           <div className="case-copy flex flex-[1_0_0] flex-row items-center self-stretch" data-node-id="1:437">
             <div className="[word-break:break-word] content-stretch flex flex-[1_0_0] flex-col gap-[32px] h-full items-start justify-center min-w-px relative text-[#161616]">
-              <p className="case-heading font-overpass font-bold leading-[normal] relative shrink-0 text-[36px] w-full" data-node-id="1:438">
+              <h2 className="case-heading font-overpass font-bold leading-[normal] relative shrink-0 text-[36px] w-full" data-node-id="1:438">
                 Exploration / Audit Process
-              </p>
+              </h2>
               <div className="font-overpass font-normal leading-[0] relative shrink-0 text-[0px] w-full" data-node-id="1:439">
                 <li className="mb-0 ms-[calc(var(--list-marker-font-size,0)*1.5*0)]">
                   <span className="[word-break:break-word] font-overpass font-bold leading-[normal] text-[16px]">The initial exploration focused on understanding employee responsibilities, existing retail workflows, and operational pain points. This process identified essential features, task flows, and interaction requirements, establishing the foundation for an intuitive tablet experience that simplifies daily operations and reduces employee workload.</span>
@@ -223,9 +201,9 @@ export default function EmployeeTablet() {
           <div className="flex flex-[1_0_0] flex-row items-center self-stretch" data-node-id="1:441">
             <div className="case-row-inner content-stretch flex flex-[1_0_0] gap-[32px] h-full items-center min-w-px py-[32px] relative">
               <div className="case-copy content-stretch flex flex-[1_0_0] flex-col gap-[32px] items-start min-w-px relative" data-node-id="1:442">
-                <p className="case-heading [word-break:break-word] font-overpass font-bold leading-[normal] relative shrink-0 text-[#161616] text-[36px] w-full" data-node-id="1:443">
+                <h2 className="case-heading [word-break:break-word] font-overpass font-bold leading-[normal] relative shrink-0 text-[#161616] text-[36px] w-full" data-node-id="1:443">
                   Discoverability / Exploration
-                </p>
+                </h2>
                 <li className="ms-[calc(var(--list-marker-font-size,0)*1.5*0)]">
                   <span className="leading-[normal] text-[16px]">The initial exploration and audit focused on understanding employee responsibilities, operational challenges, and essential task flows, establishing the foundation for an intuitive and efficient tablet experience.</span>
                 </li>
@@ -296,9 +274,9 @@ export default function EmployeeTablet() {
               </ScalableArtwork>
             </div>
             <div className="case-copy [word-break:break-word] content-stretch flex flex-[1_0_0] flex-col gap-[32px] items-start min-w-px relative text-[#161616]" data-node-id="1:466">
-              <p className="case-heading font-overpass font-bold leading-[normal] relative shrink-0 text-[36px] w-full" data-node-id="1:467">
+              <h2 className="case-heading font-overpass font-bold leading-[normal] relative shrink-0 text-[36px] w-full" data-node-id="1:467">
                 KwikKart Employee Tablet Design Goals
-              </p>
+              </h2>
               <ul className="block font-overpass font-normal leading-[0] list-disc relative shrink-0 text-[0px] w-full" data-node-id="1:468">
                 <li className="leading-[normal] mb-0 ms-[calc(var(--list-marker-font-size,0)*1.5*1)] text-[16px]">
                   <span className="[word-break:break-word] font-overpass font-bold">{`Login Workflow: `}</span>Provide secure, intuitive, and efficient employee authentication.
@@ -328,9 +306,9 @@ export default function EmployeeTablet() {
             <img alt="" className="figma-layer-with-shadow" src={imgImage380} />
           </div>
           <div className="case-copy content-stretch flex flex-[1_0_0] flex-col gap-[32px] items-start min-w-px relative" data-node-id="1:471">
-            <p className="case-heading [word-break:break-word] font-overpass font-normal leading-[normal] relative shrink-0 text-[#161616] text-[36px] w-full" data-node-id="1:472">
+            <h2 className="case-heading [word-break:break-word] font-overpass font-normal leading-[normal] relative shrink-0 text-[#161616] text-[36px] w-full" data-node-id="1:472">
               How I documented for AI
-            </p>
+            </h2>
             <li className="ms-[calc(var(--list-marker-font-size,0)*1.5*0)]">
               <span className="leading-[normal] text-[16px]">Structured documentation, standardized naming conventions, and clearly defined component rules establish a foundation for AI-assisted design, enabling faster iteration without compromising usability or design integrity.</span>
             </li>
@@ -338,9 +316,9 @@ export default function EmployeeTablet() {
         </div>
         <div className="case-row bg-white content-stretch flex gap-[32px] h-[671px] items-center p-[24px] relative rounded-[16px] shrink-0 w-full" data-node-id="1:474">
           <div className="case-copy content-stretch flex flex-col gap-[16px] items-start relative shrink-0" data-node-id="1:475">
-            <p className="case-heading [word-break:break-word] font-overpass font-bold leading-[normal] relative shrink-0 text-[#161616] text-[36px] whitespace-nowrap" data-node-id="1:476">
+            <h2 className="case-heading [word-break:break-word] font-overpass font-bold leading-[normal] relative shrink-0 text-[#161616] text-[36px] whitespace-nowrap" data-node-id="1:476">
               Lo-FI
-            </p>
+            </h2>
             <div className="content-stretch flex items-center justify-end relative shrink-0" data-node-id="1:477">
               <div className="bg-white content-stretch flex flex-col items-center p-[24px] relative rounded-[16px] shrink-0 w-[633px]" data-node-id="1:478">
                 <div className="[word-break:break-word] font-overpass font-normal leading-[0] relative shrink-0 text-[#161616] text-[0px] w-full" data-node-id="1:479">
@@ -373,9 +351,9 @@ export default function EmployeeTablet() {
             </p>
           </div>
           <div className="case-copy content-stretch flex flex-col gap-[16px] items-end relative shrink-0" data-node-id="1:487">
-            <p className="case-heading [word-break:break-word] font-overpass font-bold leading-[normal] relative shrink-0 text-[#161616] text-[36px] whitespace-nowrap" data-node-id="1:488">
+            <h2 className="case-heading [word-break:break-word] font-overpass font-bold leading-[normal] relative shrink-0 text-[#161616] text-[36px] whitespace-nowrap" data-node-id="1:488">
               Mid-Fi
-            </p>
+            </h2>
             <div className="content-stretch flex items-center justify-end relative shrink-0" data-node-id="1:489">
               <div className="bg-white content-stretch flex flex-col items-center p-[24px] relative rounded-[16px] shrink-0 w-[633px]" data-node-id="1:490">
                 <div className="[word-break:break-word] font-overpass font-normal leading-[0] relative shrink-0 text-[#161616] text-[24px] text-right w-full" data-node-id="1:491">
@@ -392,9 +370,9 @@ export default function EmployeeTablet() {
         </div>
         <div className="case-row bg-white content-stretch flex gap-[32px] h-[697px] items-center p-[24px] relative rounded-[16px] shrink-0 w-full" data-node-id="1:492">
           <div className="case-copy content-stretch flex flex-col gap-[16px] items-start relative shrink-0" data-node-id="1:493">
-            <p className="case-heading [word-break:break-word] font-overpass font-bold leading-[normal] relative shrink-0 text-[#161616] text-[36px] whitespace-nowrap" data-node-id="1:494">
+            <h2 className="case-heading [word-break:break-word] font-overpass font-bold leading-[normal] relative shrink-0 text-[#161616] text-[36px] whitespace-nowrap" data-node-id="1:494">
               Hi-fi
-            </p>
+            </h2>
             <div className="content-stretch flex items-center justify-end relative shrink-0" data-node-id="1:495">
               <div className="bg-white content-stretch flex flex-col items-center p-[24px] relative rounded-[16px] shrink-0 w-[633px]" data-node-id="1:496">
                 <div className="[word-break:break-word] font-overpass font-normal leading-[0] relative shrink-0 text-[#161616] text-[0px] w-full" data-node-id="1:497">
@@ -419,9 +397,9 @@ export default function EmployeeTablet() {
         </div>
         <div className="test-section content-stretch flex flex-col gap-[32px] h-[862px] items-center p-[24px] relative rounded-[16px] shrink-0 w-full" data-node-id="1:501">
           <div className="content-stretch flex flex-col items-start relative shrink-0" data-node-id="1:502">
-            <p className="case-heading [word-break:break-word] font-bartle leading-[normal] not-italic relative shrink-0 text-[#1d72cb] text-[36px] w-[1115.383px]" data-node-id="1:503">
+            <h2 className="case-heading [word-break:break-word] font-bartle leading-[normal] not-italic relative shrink-0 text-[#1d72cb] text-[36px] w-[1115.383px]" data-node-id="1:503">
               Test and Learn
-            </p>
+            </h2>
           </div>
           <div className="testing-preview aspect-[1152/739] content-stretch flex flex-col items-center relative shrink-0 w-full" data-node-id="1:504">
             <div className="testing-frame content-stretch flex flex-[1_0_0] flex-col items-center min-h-px overflow-clip relative rounded-[64.416px] w-[1139px]" data-node-id="1:505">
@@ -434,9 +412,9 @@ export default function EmployeeTablet() {
         <div className="result-section content-stretch flex flex-col gap-[32px] items-center relative shrink-0 w-full" data-node-id="1:507">
           <div className="content-stretch flex items-center justify-center relative shrink-0 w-full" data-node-id="1:508">
             <div className="bg-[#1d72cb] content-stretch flex flex-[1_0_0] flex-col items-start min-w-px p-[24px] relative rounded-[16px]" data-node-id="1:509">
-              <p className="case-heading [word-break:break-word] font-bartle leading-[normal] not-italic relative shrink-0 text-[#f8f9fc] text-[36px] w-full" data-node-id="1:510">
+              <h2 className="case-heading [word-break:break-word] font-bartle leading-[normal] not-italic relative shrink-0 text-[#f8f9fc] text-[36px] w-full" data-node-id="1:510">
                 Results
-              </p>
+              </h2>
             </div>
           </div>
           <div className="metric-grid content-stretch flex gap-[40px] items-center relative shrink-0 w-full" data-node-id="1:511">
@@ -468,7 +446,7 @@ export default function EmployeeTablet() {
         </div>
         <div className="reflection content-stretch flex flex-col gap-[32px] items-center p-[24px] relative shrink-0" data-node-id="1:521">
           <div className="content-stretch flex flex-col items-start relative shrink-0" data-node-id="1:522">
-            <p className="case-heading [word-break:break-word] font-overpass font-bold leading-[normal] relative shrink-0 text-[#161616] text-[36px] whitespace-nowrap" data-node-id="1:523">{`Reflection & Future Opportunities`}</p>
+            <h2 className="case-heading [word-break:break-word] font-overpass font-bold leading-[normal] relative shrink-0 text-[#161616] text-[36px] whitespace-nowrap" data-node-id="1:523">{`Reflection & Future Opportunities`}</h2>
           </div>
           <div className="content-stretch flex items-center justify-center relative shrink-0" data-node-id="1:524">
             <div className="content-stretch flex flex-col items-end p-[24px] relative rounded-[16px] shrink-0 w-[1289.731px]" data-node-id="1:525">
@@ -479,52 +457,7 @@ export default function EmployeeTablet() {
           </div>
         </div>
       </main>
-      <footer className="bg-[#1d72cb] content-stretch flex flex-col gap-[24px] items-center justify-center overflow-clip pb-[10px] pt-[120px] px-[24px] relative shadow-[0px_8px_16px_0px_rgba(89,186,227,0.25)] shrink-0 w-full" data-node-id="1:527" data-name="Navbar">
-        <div className="border-b border-solid border-white content-stretch flex gap-[120px] items-center pb-[16px] relative shrink-0" data-node-id="1:528">
-          <div className="content-stretch flex flex-col items-start relative shrink-0 w-[253.875px]" data-node-id="1:529">
-            <p className="[word-break:break-word] font-bartle leading-[normal] not-italic relative shrink-0 text-[96px] text-center text-white w-full" data-node-id="1:530">
-              NV
-            </p>
-          </div>
-          <div className="content-stretch flex items-center relative shrink-0" data-node-id="1:531">
-            <div className="content-stretch flex gap-[24px] items-start relative shrink-0" data-node-id="1:532">
-              <a href="index.html" className="content-stretch flex items-center justify-center p-[8px] relative rounded-[4px] shrink-0 w-[120px]" data-node-id="1:533" data-name="Button">
-                <p className="[word-break:break-word] font-overpass font-bold leading-[normal] relative shrink-0 text-[18px] text-white whitespace-nowrap" data-node-id="1:534">
-                  Home
-                </p>
-              </a>
-              <div className="[word-break:break-word] content-stretch flex flex-col gap-[8px] items-center justify-center leading-[normal] p-[8px] relative rounded-[4px] shrink-0 text-white" data-node-id="1:535" data-name="Button">
-                <a href="index.html#projects" className="font-overpass font-bold relative shrink-0 text-[18px] w-full" data-node-id="1:536">
-                  Projects
-                </a>
-                <a href="design-system.html" className="font-overpass font-light relative shrink-0 text-[14px] w-full" data-node-id="1:537">
-                  SaaS Design System
-                </a>
-                <a href="employee-tablet.html" className="font-overpass font-light relative shrink-0 text-[14px] w-full" data-node-id="1:538">
-                  Employee Tablet
-                </a>
-                <a href="retailer-saas.html" className="font-overpass font-light relative shrink-0 text-[14px] w-full" data-node-id="1:539">
-                  Retailer SaaS
-                </a>
-              </div>
-              <div className="[word-break:break-word] content-stretch flex flex-col gap-[8px] items-center justify-center leading-[normal] p-[8px] relative rounded-[4px] shrink-0 text-white w-[208px]" data-node-id="1:540" data-name="Button">
-                <a href="index.html#about" className="font-overpass font-bold relative shrink-0 text-[18px] w-full" data-node-id="1:541">
-                  About
-                </a>
-                <a href="index.html#about" className="font-overpass font-light relative shrink-0 text-[14px] w-full" data-node-id="1:542">
-                  About Me
-                </a>
-                <p aria-disabled="true" className="font-overpass font-light relative shrink-0 text-[14px] w-full" data-node-id="1:543">
-                  Resume
-                </p>
-              </div>
-            </div>
-          </div>
-        </div>
-        <p className="[word-break:break-word] font-overpass font-bold leading-[normal] relative shrink-0 text-[16px] text-white whitespace-nowrap" data-node-id="1:544">
-          © 2026 Nicholas Vittitow
-        </p>
-      </footer>
+      <SiteFooter />
     </div>
   );
 }
