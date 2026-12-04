@@ -71,11 +71,12 @@
 }
 
 .intro {
-  padding-block: clamp(1.25rem, 3vw, 2.5rem) clamp(2.5rem, 6vw, 5.5rem);
+  padding-bottom: clamp(2.5rem, 6vw, 5.5rem);
   background: var(--brand-paper);
 }
 
 .intro-showcase {
+  --hero-gutter: max(5%, calc((100% - 1440px) / 2));
   position: relative;
   container-type: inline-size;
   min-height: clamp(34rem, 48vw, 48rem);
@@ -86,11 +87,22 @@
   inset: 0;
   overflow: clip;
   isolation: isolate;
-  border-radius: clamp(1rem, 2.6vw, 2rem);
+  --cutaway-unit: min(1cqi, 1rem);
   clip-path: polygon(
-    0 0, 100% 0, 100% 80%, 76% 80%, 74% 80.5%, 72.5% 82%,
-    65% 98%, 64% 99.4%, 62.5% 100%, 37.5% 100%, 36% 99.4%,
-    35% 98%, 27.5% 82%, 26% 80.5%, 24% 80%, 0 80%
+    0 0, 100% 0, 100% 80%,
+    calc(50% + 26 * var(--cutaway-unit)) 80%,
+    calc(50% + 24 * var(--cutaway-unit)) 80.5%,
+    calc(50% + 22.5 * var(--cutaway-unit)) 82%,
+    calc(50% + 15 * var(--cutaway-unit)) 98%,
+    calc(50% + 14 * var(--cutaway-unit)) 99.4%,
+    calc(50% + 12.5 * var(--cutaway-unit)) 100%,
+    calc(50% - 12.5 * var(--cutaway-unit)) 100%,
+    calc(50% - 14 * var(--cutaway-unit)) 99.4%,
+    calc(50% - 15 * var(--cutaway-unit)) 98%,
+    calc(50% - 22.5 * var(--cutaway-unit)) 82%,
+    calc(50% - 24 * var(--cutaway-unit)) 80.5%,
+    calc(50% - 26 * var(--cutaway-unit)) 80%,
+    0 80%
   );
   background: var(--hero-gradient);
 }
@@ -138,7 +150,7 @@
   position: absolute;
   z-index: 2;
   top: 42%;
-  left: 5%;
+  left: var(--hero-gutter);
   width: clamp(13rem, 25%, 21rem);
   padding: clamp(1rem, 2.25cqi, 2rem);
   border: 1px solid #e8f3f966;
@@ -179,14 +191,14 @@
 }
 
 .intro-actions {
-  left: 5%;
-  width: 23%;
+  left: var(--hero-gutter);
+  width: min(23%, 20rem);
   flex-wrap: wrap;
 }
 
 .intro-experience {
-  right: 5%;
-  width: 20%;
+  right: var(--hero-gutter);
+  width: min(20%, 16rem);
   padding-top: 0.75rem;
   border-top: 1px solid var(--brand-line);
   color: var(--brand-ink);
@@ -708,14 +720,17 @@
 
 @media (width <= 900px) {
   .intro-showcase {
+    --hero-gutter: var(--shell-gutter);
     display: grid;
     grid-template-columns: minmax(0, 1fr) auto;
     gap: 1rem;
     min-height: 0;
+    padding-inline: var(--hero-gutter);
   }
 
   .intro-art {
     position: relative;
+    margin-inline: calc(-1 * var(--hero-gutter));
     grid-column: 1 / -1;
     grid-row: 1;
     min-height: clamp(20rem, 78cqi, 35rem);

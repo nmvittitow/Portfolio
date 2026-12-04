@@ -80,28 +80,26 @@ export default function Home() {
       <SiteHeader home />
       <main>
         <section className="intro" aria-labelledby="intro-title">
-          <div className="site-shell intro-layout">
-            <div className="intro-showcase">
-              <div className="intro-copy">
-                <p className="intro-summary">
-                  I enjoy bridging the gap between human needs and business objectives through purposeful design.
-                </p>
-              </div>
-              <div className="intro-art">
-                <h1 id="intro-title" className="intro-masthead">
-                  <span>Nicholas</span>{' '}<span>Vittitow</span>
-                </h1>
-                <div className="intro-portrait-frame">
-                  <img className="intro-portrait" src={portrait} alt="Nicholas Vittitow" width="1024" height="1536" fetchPriority="high" />
-                </div>
-                <p className="intro-role">UI / UX Designer &amp; Marketing Designer</p>
-              </div>
-              <div className="intro-actions">
-                <a className="portfolio-button primary-button" href="#projects">View projects <Arrow /></a>
-                <a className="portfolio-button secondary-button" href="#about">About me</a>
-              </div>
-              <p className="intro-experience"><strong>2+</strong><span>Years of design experience</span></p>
+          <div className="intro-showcase">
+            <div className="intro-copy">
+              <p className="intro-summary">
+                I enjoy bridging the gap between human needs and business objectives through purposeful design.
+              </p>
             </div>
+            <div className="intro-art">
+              <h1 id="intro-title" className="intro-masthead">
+                <span>Nicholas</span>{' '}<span>Vittitow</span>
+              </h1>
+              <div className="intro-portrait-frame">
+                <img className="intro-portrait" src={portrait} alt="Nicholas Vittitow" width="1024" height="1536" fetchPriority="high" />
+              </div>
+              <p className="intro-role">UI / UX Designer &amp; Marketing Designer</p>
+            </div>
+            <div className="intro-actions">
+              <a className="portfolio-button primary-button" href="#projects">View projects <Arrow /></a>
+              <a className="portfolio-button secondary-button" href="#about">About me</a>
+            </div>
+            <p className="intro-experience"><strong>2+</strong><span>Years of design experience</span></p>
           </div>
         </section>
 
