@@ -69,11 +69,6 @@
   color: var(--brand-blue);
 }
 
-.site-nav [aria-disabled],
-.site-footer [aria-disabled] {
-  opacity: 0.65;
-}
-
 .intro {
   padding-bottom: clamp(2.5rem, 6vw, 5.5rem);
   background: var(--brand-paper);

@@ -1,5 +1,7 @@
 import React, { useRef, useState } from 'react';
 
+const resumeUrl = `${import.meta.env.BASE_URL}resume.pdf`;
+
 export function SiteHeader({ home = false }) {
   const page = home ? '' : 'index.html';
   const [menuOpen, setMenuOpen] = useState(false);
@@ -30,7 +32,7 @@ export function SiteHeader({ home = false }) {
         <nav className="site-nav" id="site-navigation" aria-label="Main navigation">
           <a href={`${page}#projects`} onClick={() => setMenuOpen(false)}>Projects</a>
           <a href={`${page}#about`} onClick={() => setMenuOpen(false)}>About</a>
-          <span aria-disabled="true">Resume</span>
+          <a href={resumeUrl} target="_blank" rel="noopener" aria-label="Resume PDF (opens in a new tab)" onClick={() => setMenuOpen(false)}>Resume</a>
         </nav>
       </div>
     </header>
@@ -55,7 +57,7 @@ export function SiteFooter({ home = false }) {
             <div>
               <p>About</p>
               <a href={`${page}#about`}>About Me</a>
-              <span aria-disabled="true">Resume</span>
+              <a href={resumeUrl} target="_blank" rel="noopener" aria-label="Resume PDF (opens in a new tab)">Resume</a>
             </div>
           </nav>
         </div>
