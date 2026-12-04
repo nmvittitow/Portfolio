@@ -801,14 +801,12 @@
   .site-menu-toggle {
     display: inline-flex;
     align-items: center;
-    gap: 0.6rem;
-    min-height: 44px;
-    padding-inline: 0.8rem;
+    justify-content: center;
+    width: 44px;
+    height: 44px;
     border: 1px solid var(--brand-line);
     border-radius: 0.5rem;
     color: var(--brand-blue);
-    font-size: 0.85rem;
-    font-weight: 700;
     cursor: pointer;
   }
 
@@ -823,8 +821,13 @@
 
   .site-menu-icon {
     position: relative;
-    width: 1rem;
+    width: 1.125rem;
     height: 1rem;
+    background: linear-gradient(currentColor, currentColor) center / 100% 2px no-repeat;
+  }
+
+  .site-menu-toggle[aria-expanded="true"] .site-menu-icon {
+    background: none;
   }
 
   .site-menu-icon::before,
@@ -837,11 +840,11 @@
   }
 
   .site-menu-icon::before {
-    top: 4px;
+    top: 2px;
   }
 
   .site-menu-icon::after {
-    bottom: 4px;
+    bottom: 2px;
   }
 
   .site-menu-toggle[aria-expanded="true"] .site-menu-icon::before {

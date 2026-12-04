@@ -20,11 +20,12 @@ export function SiteHeader({ home = false }) {
           className="site-menu-toggle"
           type="button"
           ref={menuButton}
+          aria-label="Menu"
           aria-expanded={menuOpen}
           aria-controls="site-navigation"
           onClick={() => setMenuOpen(open => !open)}
         >
-          Menu <span className="site-menu-icon" aria-hidden="true" />
+          <span className="site-menu-icon" aria-hidden="true" />
         </button>
         <nav className="site-nav" id="site-navigation" aria-label="Main navigation">
           <a href={`${page}#projects`} onClick={() => setMenuOpen(false)}>Projects</a>
