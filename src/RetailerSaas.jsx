@@ -12,6 +12,7 @@ const imgImage402 = `${import.meta.env.BASE_URL}assets/retailer-saas-image402.pn
 const imgImage403 = `${import.meta.env.BASE_URL}assets/retailer-saas-image403.png`;
 const imgImage404 = `${import.meta.env.BASE_URL}assets/retailer-saas-image404.png`;
 const imgWebsiteOptimized1 = `${import.meta.env.BASE_URL}assets/retailer-saas-website-optimized1.png`;
+const dashboardDemo = `${import.meta.env.BASE_URL}assets/retailer-saas-dashboard.gif`;
 const imgLucideArrowDownRight = `${import.meta.env.BASE_URL}assets/retailer-saas-lucide-arrow-down-right.svg`;
 const imgUser = `${import.meta.env.BASE_URL}assets/retailer-saas-user.svg`;
 const imgEndpoint = `${import.meta.env.BASE_URL}assets/retailer-saas-endpoint.svg`;
@@ -370,13 +371,10 @@ export default function RetailerSaas() {
               Test and Learn
             </h2>
           </div>
-          <div className="testing-preview aspect-[745/494] content-stretch flex flex-col items-start overflow-clip relative rounded-[42px] shrink-0 w-full" data-node-id="1:667">
-            <div className="content-stretch flex flex-[1_0_0] flex-col items-center min-h-px overflow-clip relative w-full" data-node-id="1:668">
-              <div className="aspect-[745/494] relative rounded-[55px] shrink-0 w-full" data-node-id="1:669" data-name="website-optimized 1">
-                <img alt="" className="absolute inset-0 size-full pointer-events-none" src={imgWebsiteOptimized1} />
-              </div>
-            </div>
-          </div>
+          <picture className="testing-preview block w-full shrink-0 overflow-hidden" data-node-id="1:667">
+            <source media="(prefers-reduced-motion: reduce)" srcSet={imgWebsiteOptimized1} />
+            <img alt="Palmers Market dashboard and store heatmap demo" className="block aspect-video w-full object-contain bg-black" src={dashboardDemo} width="800" height="450" loading="lazy" />
+          </picture>
         </div>
         <div className="result-section content-stretch flex flex-col gap-[32px] items-center relative shrink-0 w-full" data-node-id="1:670">
           <div className="content-stretch flex items-center justify-center relative shrink-0 w-full" data-node-id="1:671">
