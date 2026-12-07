@@ -1,4 +1,5 @@
 import React from 'react';
+import CaseStudyDemo from './CaseStudyDemo';
 import { SiteHeader, SiteFooter } from './SiteChrome';
 import ScalableArtwork from './ScalableArtwork';
 
@@ -15,6 +16,7 @@ const imgImage385 = `${import.meta.env.BASE_URL}assets/employee-tablet-image385.
 const imgImage383 = `${import.meta.env.BASE_URL}assets/employee-tablet-image383.png`;
 const imgImage384 = `${import.meta.env.BASE_URL}assets/employee-tablet-image384.png`;
 const imgWebsiteOptimized021 = `${import.meta.env.BASE_URL}assets/employee-tablet-website-optimized021.png`;
+const signInDemo = `${import.meta.env.BASE_URL}assets/employee-tablet-sign-in.gif`;
 const imgLucideArrowDownRight = `${import.meta.env.BASE_URL}assets/employee-tablet-lucide-arrow-down-right.svg`;
 const imgUser = `${import.meta.env.BASE_URL}assets/employee-tablet-user.svg`;
 const imgEndpoint = `${import.meta.env.BASE_URL}assets/employee-tablet-endpoint.svg`;
@@ -395,19 +397,18 @@ export default function EmployeeTablet() {
             </p>
           </div>
         </div>
-        <div className="test-section content-stretch flex flex-col gap-[32px] h-[862px] items-center p-[24px] relative rounded-[16px] shrink-0 w-full" data-node-id="1:501">
+        <div className="test-section content-stretch flex flex-col gap-[32px] items-center p-[24px] relative rounded-[16px] shrink-0 w-full" data-node-id="1:501">
           <div className="content-stretch flex flex-col items-start relative shrink-0" data-node-id="1:502">
             <h2 className="case-heading [word-break:break-word] font-bartle leading-[normal] not-italic relative shrink-0 text-[#1d72cb] text-[36px] w-[1115.383px]" data-node-id="1:503">
               Test and Learn
             </h2>
           </div>
-          <div className="testing-preview aspect-[1152/739] content-stretch flex flex-col items-center relative shrink-0 w-full" data-node-id="1:504">
-            <div className="testing-frame content-stretch flex flex-[1_0_0] flex-col items-center min-h-px overflow-clip relative rounded-[64.416px] w-[1139px]" data-node-id="1:505">
-              <div className="testing-figure h-[748.04px] relative rounded-[23.969px] shrink-0 w-[1130.078px]" data-node-id="1:506" data-name="website-optimized-02 1">
-                <img alt="" className="absolute left-[-4.461px] top-0 h-[739px] w-[1139px] max-w-none pointer-events-none" src={imgWebsiteOptimized021} />
-              </div>
-            </div>
-          </div>
+          <CaseStudyDemo
+            animation={signInDemo}
+            still={imgWebsiteOptimized021}
+            alt="KwikKart employee tablet sign-in demo"
+            nodeId="1:504"
+          />
         </div>
         <div className="result-section content-stretch flex flex-col gap-[32px] items-center relative shrink-0 w-full" data-node-id="1:507">
           <div className="content-stretch flex items-center justify-center relative shrink-0 w-full" data-node-id="1:508">
