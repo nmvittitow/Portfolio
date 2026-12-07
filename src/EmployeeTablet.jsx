@@ -1,4 +1,5 @@
 import React from 'react';
+import CaseStudyDemo from './CaseStudyDemo';
 import { SiteHeader, SiteFooter } from './SiteChrome';
 import ScalableArtwork from './ScalableArtwork';
 
@@ -402,10 +403,12 @@ export default function EmployeeTablet() {
               Test and Learn
             </h2>
           </div>
-          <picture className="testing-preview block w-full shrink-0 overflow-hidden" data-node-id="1:504">
-            <source media="(prefers-reduced-motion: reduce)" srcSet={imgWebsiteOptimized021} />
-            <img alt="KwikKart employee tablet sign-in demo" className="block aspect-video w-full object-contain bg-black" src={signInDemo} width="800" height="450" loading="lazy" />
-          </picture>
+          <CaseStudyDemo
+            animation={signInDemo}
+            still={imgWebsiteOptimized021}
+            alt="KwikKart employee tablet sign-in demo"
+            nodeId="1:504"
+          />
         </div>
         <div className="result-section content-stretch flex flex-col gap-[32px] items-center relative shrink-0 w-full" data-node-id="1:507">
           <div className="content-stretch flex items-center justify-center relative shrink-0 w-full" data-node-id="1:508">

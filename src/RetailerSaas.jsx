@@ -1,4 +1,5 @@
 import React from 'react';
+import CaseStudyDemo from './CaseStudyDemo';
 import { SiteHeader, SiteFooter } from './SiteChrome';
 
 const imgImage386 = `${import.meta.env.BASE_URL}assets/retailer-saas-image386.png`;
@@ -371,10 +372,12 @@ export default function RetailerSaas() {
               Test and Learn
             </h2>
           </div>
-          <picture className="testing-preview block w-full shrink-0 overflow-hidden" data-node-id="1:667">
-            <source media="(prefers-reduced-motion: reduce)" srcSet={imgWebsiteOptimized1} />
-            <img alt="Palmers Market dashboard and store heatmap demo" className="block aspect-video w-full object-contain bg-black" src={dashboardDemo} width="800" height="450" loading="lazy" />
-          </picture>
+          <CaseStudyDemo
+            animation={dashboardDemo}
+            still={imgWebsiteOptimized1}
+            alt="Palmers Market dashboard and store heatmap demo"
+            nodeId="1:667"
+          />
         </div>
         <div className="result-section content-stretch flex flex-col gap-[32px] items-center relative shrink-0 w-full" data-node-id="1:670">
           <div className="content-stretch flex items-center justify-center relative shrink-0 w-full" data-node-id="1:671">
